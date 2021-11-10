@@ -1,4 +1,8 @@
-Welcome! 👋
+# Welcome! 👋
+
+🔗 Working doc with schedule for community calls etc.: [📝 JoinMarket Web UI](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
+
+## Intro Message
 
 (This is a copy of the pinned message in our [Telegram group](https://t.me/JoinMarketWebUI)).
 
