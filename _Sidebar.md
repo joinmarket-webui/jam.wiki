@@ -1,4 +1,4 @@
 - [Home](home)
 - [Community Calls](community-calls)
-    - [Community Call 2021-11-03](community-call-2021-11-02)
-    - [Community Call 2021-11-10](community-call-2021-11-10)
+    - [Community Call #1](community-call-1)
+    - [Community Call #2](community-call-2)
