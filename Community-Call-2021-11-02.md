@@ -1,6 +1,5 @@
-- 🔗 [Call Link](https://meet.jit.si/JoinMarketWebUI1)
 - 📹 [Recording](https://www.youtube.com/watch?v=qx7SUQiIJAY) (issues with audio starting around minute 24)
-- 📝  [Call Notes](https://docs.google.com/document/d/1AWz-UyCvtcB05f7WJH_-505lYeLQOP0w7NTqWMwj9DA)
+- 📝 [Call Notes](https://docs.google.com/document/d/1AWz-UyCvtcB05f7WJH_-505lYeLQOP0w7NTqWMwj9DA)
 
 ---
 
