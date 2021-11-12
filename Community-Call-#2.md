@@ -1,4 +1,4 @@
-Resources for the community call on 2021-11-10
+Resources for the community call on 2021-11-10.
 
 - 📹 [Recording](https://youtu.be/OfJwQYI2yjc)
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.7vj76vwgljg4)
