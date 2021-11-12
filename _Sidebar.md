@@ -1,4 +1,4 @@
 - [Home](home)
 - [Community Calls](community-calls)
-    - [Community Call #1](community-call-1)
+    - [Community Call #1](community-call-#1)
     - [Community Call #2](community-call-2)
