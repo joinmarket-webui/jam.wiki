@@ -1,5 +1,5 @@
 - 📹 [Recording](https://youtu.be/OfJwQYI2yjc)
-- 📝 [Call Notes](https://docs.google.com/document/d/1AWz-UyCvtcB05f7WJH_-505lYeLQOP0w7NTqWMwj9DA)
+- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.7vj76vwgljg4)
 
 ---
 ## Misc.
