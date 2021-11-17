@@ -5,4 +5,4 @@ Resources for the community call on 2021-11-17.
 
 ## Additional Material
 
-- ...
+- [Wireframes](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=267%3A3873)
