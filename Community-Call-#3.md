@@ -7,3 +7,4 @@ Resources for the community call on 2021-11-17.
 
 - [Concept for transaction recommendations](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=267%3A3873)
 - [Concept for transaction initiation](https://www.figma.com/file/tEbVSLMexYtR3FphGuotJ0/CJ?node-id=0%3A1)
+- [Bitcoin UI Kit](https://www.bitcoinuikit.com/)
