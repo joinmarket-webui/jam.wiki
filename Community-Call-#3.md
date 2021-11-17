@@ -1,3 +1,8 @@
-Scheduled for 2021-11-17.
+Resources for the community call on 2021-11-17.
 
-Links will follow. See the [Telegram Group](https://t.me/JoinMarketWebUI) for details.
+- 📹 Recording: Will follow soon.
+- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
+
+## Additional Material
+
+- ...
