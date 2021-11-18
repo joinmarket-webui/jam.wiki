@@ -26,7 +26,7 @@ Tutorials:
 
 Code:
 * [JSON-RPC API documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JSON-RPC-API-using-jmwalletd.md) (API was merged 2 weeks ago)
-* [React Native prototype](https://github.com/JoinMarket-Org/jm-web-client/commits/main) (summer hack project, pre-alpha)
+* [React prototype](React-Prototype) (summer hack project, pre-alpha)
 
 Design:
 * [Bitcoin Design Guide](https://bitcoin.design/guide/)
