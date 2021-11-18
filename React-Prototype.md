@@ -1,8 +1,6 @@
 There is a Web UI prototype, written in React, which has some initial functionality. The prototype builts upon work done by [Shobhitaa](https://github.com/shobhitaa), [Abhishek](https://github.com/abhishek0405), and [Adam](https://github.com/AdamISZ) (waxwing) himself. The screenshots below are from [Dennis' branch](https://github.com/dennisreimann/jm-web-client), commit [ba26cf637076444c7fadc82f6538eee5bd3b796a](https://github.com/dennisreimann/jm-web-client/commit/ba26cf637076444c7fadc82f6538eee5bd3b796a).
 
-Repository:
-
-* [jm-web-client](https://github.com/JoinMarket-Org/jm-web-client)
+GitHub repository: JoinMarket-Org/[jm-web-client](https://github.com/JoinMarket-Org/jm-web-client)
 
 ![Wallet Screen (prototype)](https://i.imgur.com/fXu8zqf.png)
 
