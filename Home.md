@@ -2,7 +2,7 @@
 
 🔗 Working doc with schedule for community calls etc.: [📝 JoinMarket Web UI](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
 
-We decided to create a separate GitHub organization to keep the overhead low. If the project is further along we might wanna move the good stuff to the "official" [JoinMarket-Org](https://github.com/JoinMarket-Org/) organization.
+ℹ️ We decided to create a separate GitHub organization to keep the overhead low. If the project is further along we might wanna move the good stuff to the "official" [JoinMarket-Org](https://github.com/JoinMarket-Org/) organization.
 
 ## Intro Message
 
@@ -20,17 +20,22 @@ An obvious first step would be to figure out how this thing could look like from
 
 Looking forward to having a lively discussion with all of you here!
 
-Some (hopefully useful) links:
+### Further Links
+
+Organization:
+* [JoinMarket Web UI Google Doc 📝](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
+* [Telegram Group 💬](https://t.me/JoinMarketWebUI)
 
 Tutorials:
 * [KIS Guide on JoinMarket](https://www.keepitsimplebitcoin.com/joinmarket/)
 * [German tutorial on JoinMarketQt](https://youtu.be/DED4wlNu-L4)
 
 Code:
+* [React prototype](React-Prototype) (summer hack project, pre-alpha) 🧑‍💻
 * [JSON-RPC API documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JSON-RPC-API-using-jmwalletd.md) (API was merged 2 weeks ago)
-* [React prototype](React-Prototype) (summer hack project, pre-alpha)
 
 Design:
+* [Figma Prototypes](Figma) 🎨
 * [Bitcoin Design Guide](https://bitcoin.design/guide/)
 * [Bitcoin Design Main Page](https://bitcoin.design/) (with link to Slack)
 
