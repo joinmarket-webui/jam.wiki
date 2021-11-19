@@ -2,6 +2,8 @@
 
 🔗 Working doc with schedule for community calls etc.: [📝 JoinMarket Web UI](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
 
+We decided to create a separate GitHub organization to keep the overhead low. If the project is further along we might wanna move the good stuff to the "official" [JoinMarket-Org](https://github.com/JoinMarket-Org/) organization.
+
 ## Intro Message
 
 (This is a copy of the pinned message in our [Telegram group](https://t.me/JoinMarketWebUI)).
