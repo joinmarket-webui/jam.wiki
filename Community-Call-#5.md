@@ -1,7 +1,7 @@
 Resources for the community call on 2021-12-01.
 
 - 📹 Recording will be available soon
-- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.ee9cxcfg31nn)
+- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.fu63gknre1pu)
 
 Please leave comments on the following Figma files:
 - [Christoph's Concept & Wireframes](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=267%3A3873)
