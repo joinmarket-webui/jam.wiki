@@ -1,6 +1,6 @@
 Resources for the community call on 2021-12-01.
 
-- 📹 [Recording](https://www.dropbox.com/s/l6rzq2qqx5lhrl2/bitcoindesign%20on%202021-12-01%2020-48.mp4?dl=0)
+- 📹 [Recording](https://www.dropbox.com/s/l6rzq2qqx5lhrl2/bitcoindesign%20on%202021-12-01%2020-48.mp4?dl=0) ([YouTube](https://youtu.be/50KSfkaSpXU))
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.fu63gknre1pu)
 
 Please leave comments on the following Figma files:
