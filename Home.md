@@ -26,18 +26,18 @@ Organization:
 * [JoinMarket Web UI Google Doc 📝](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
 * [Telegram Group 💬](https://t.me/JoinMarketWebUI)
 
-Tutorials:
-* [KIS Guide on JoinMarket](https://www.keepitsimplebitcoin.com/joinmarket/)
-* [German tutorial on JoinMarketQt](https://youtu.be/DED4wlNu-L4)
-
 Code:
-* [React prototype](React-Prototype) (summer hack project, pre-alpha) 🧑‍💻
+* [React prototype](React-Prototype) 🧑‍💻
 * [JSON-RPC API documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JSON-RPC-API-using-jmwalletd.md) (API was merged 2 weeks ago)
 
 Design:
 * [Figma Prototypes](Figma) 🎨
 * [Bitcoin Design Guide](https://bitcoin.design/guide/)
 * [Bitcoin Design Main Page](https://bitcoin.design/) (with link to Slack)
+
+Tutorials:
+* [KIS Guide on JoinMarket](https://www.keepitsimplebitcoin.com/joinmarket/)
+* [German tutorial on JoinMarketQt](https://youtu.be/DED4wlNu-L4)
 
 Other resources:
 * [JoinMarket presentation](https://youtu.be/hwmvZVQ4C4M) at Understanding Bitcoin
