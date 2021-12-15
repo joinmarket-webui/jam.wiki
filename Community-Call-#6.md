@@ -1,6 +1,6 @@
 Resources for the community call on 714,302 (2021-12-15).
 
-- 📹 Recording will be available shortly
+- 📹 [Recording](https://www.dropbox.com/s/8rrvkofc6p05kb0/joinmarketwebui6%20on%202021-12-15%2021-51.mp4?dl=0)
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.fu63gknre1pu)
 
 
