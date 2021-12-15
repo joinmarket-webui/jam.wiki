@@ -4,6 +4,9 @@ GitHub repository: [joinmarket-webui/jm-web-client](https://github.com/joinmarke
 
 ![Wallet Screen (prototype)](https://i.imgur.com/fXu8zqf.png)
 
+# Docker Regtest Setup
+
+See [docker/regtest/readme.md](https://github.com/joinmarket-webui/jm-web-client/blob/main/docker/regtest/readme.md)
 
 # RaspiBlitz Setup
 
