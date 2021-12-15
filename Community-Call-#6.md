@@ -36,4 +36,15 @@ openoms says:so Makers can earn
 22:38
 tbk says:ah, okay. thx. 
 22:38
+openoms
+openoms says:
+https://github.com/rootzoll/raspiblitz/issues/2767
+22:50
+Christoph
+Christoph says:😮 
+22:50
+openoms
+openoms says:
+https://cockpit-project.org/
+22:51
 ```
