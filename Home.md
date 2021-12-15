@@ -28,7 +28,7 @@ Organization:
 
 Code:
 * [React prototype](React-Prototype) 🧑‍💻
-* [JSON-RPC API documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JSON-RPC-API-using-jmwalletd.md) (API was merged 2 weeks ago)
+* [JSON-RPC API documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JSON-RPC-API-using-jmwalletd.md)
 
 Design:
 * [Figma Prototypes](Figma) 🎨
