@@ -6,7 +6,8 @@ Resources for the community call on 714,302 (2021-12-15).
 
 ## Additional Material
 
-- TBD
+- [PR for RaspiBlitz integration](https://github.com/rootzoll/raspiblitz/pull/2747)
+- []
 
 ## Chat Log
 
@@ -47,4 +48,8 @@ openoms
 openoms says:
 https://cockpit-project.org/
 22:51
+https://twitter.com/openoms/status/1468902972306436099
+openoms says:
+https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1114
+22:52
 ```
