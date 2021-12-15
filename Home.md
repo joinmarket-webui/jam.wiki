@@ -20,7 +20,7 @@ An obvious first step would be to figure out how this thing could look like from
 
 Looking forward to having a lively discussion with all of you here!
 
-### Further Links
+## Further Links
 
 Organization:
 * [JoinMarket Web UI Google Doc 📝](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
