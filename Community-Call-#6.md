@@ -11,5 +11,29 @@ Resources for the community call on 714,302 (2021-12-15).
 ## Chat Log
 
 ```
-TBD
+Christoph says:Regtest rich! 
+21:08
+Fellow Jitster says:🤑 
+21:08
+Fellow Jitster says:I am audio only, sorry. 
+21:10
+Fellow Jitster says:Super nice! 
+21:11
+d11n says:For reference, here's the PayJoin spec 
+https://github.com/bitcoin/bips/blob/master/bip-0078.mediawiki
+ 
+21:41
+tbk says:afk ~5min. I might manage to get a working mic. m| 
+tbk says:re 
+22:04
+Fellow Jitster says:I'll re-watch the rest of the session tomorrow. Great work edi! 
+22:10
+tbk says:How important is the Tumbler for v1? 
+22:36
+openoms says:I do think that Tumbler is a n advanced used case, but also  an important function 
+openoms says:just to note that generates the most usage 
+openoms says:so Makers can earn 
+22:38
+tbk says:ah, okay. thx. 
+22:38
 ```
