@@ -9,6 +9,7 @@ Resources for the community call on 714,302 (2021-12-15).
 - [PR for RaspiBlitz integration](https://github.com/rootzoll/raspiblitz/pull/2747)
 - [Readme for regtest setup via Docker](https://github.com/joinmarket-webui/jm-web-client/tree/main/docker/regtest) 
 - [Python-based prototype by manasgandy](https://github.com/manasgandy/joinmarket-gui)
+- [BTCPay Server JoinMarket support](https://docs.btcpayserver.org/Docker/joinmarket/)
 
 ## Chat Log
 
