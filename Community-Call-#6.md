@@ -53,4 +53,11 @@ https://twitter.com/openoms/status/1468902972306436099
 openoms says:
 https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1114
 22:52
+Gigi says: See 
+https://github.com/joinmarket-webui/jm-web-client/tree/main/docker/regtest
+ for our docker setup 
+22:57
+d11n says:
+https://docs.btcpayserver.org/Docker/joinmarket/
+22:57
 ```
