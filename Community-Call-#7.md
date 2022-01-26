@@ -1,6 +1,6 @@
 Resources for the community call on 714,302 (2021-12-15).
 
-- 📹 [Recording 1](https://www.dropbox.com/s/df75pwe46wdwntx/joinmarketwebui7%20on%202022-01-25%2016-51.mp4?dl=0) ([YouTube](https://youtu.be/2xeT77ep7DU))
+- 📹 [Recording 1](https://www.dropbox.com/s/df75pwe46wdwntx/joinmarketwebui7%20on%202022-01-25%2016-51.mp4?dl=0) ([YouTube](https://youtu.be/2xeT77ep7DU), [BitcoinTV](https://bitcointv.com/w/cS4ZErAyfEHWZmVf6YCzYP))
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.m4w97ubd6yjh)
 
 ## Additional Material
