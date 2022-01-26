@@ -6,7 +6,8 @@ Resources for the community call on 714,302 (2021-12-15).
 ## Additional Material
 
 - [Milestones](https://github.com/joinmarket-webui/joinmarket-webui/milestones?direction=asc&sort=title&state=open)
-- [Project Board](https://github.com/orgs/joinmarket-webui/projects/1/views/4) and [table view](https://github.com/orgs/joinmarket-webui/projects/1/views/1)
+- [Project Board](https://github.com/orgs/joinmarket-webui/projects/1/views/4) and [Table View](https://github.com/orgs/joinmarket-webui/projects/1/views/1)
+- [Screenshots of the current state](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=2771%3A66663)
 
 ## Chat Log
 
