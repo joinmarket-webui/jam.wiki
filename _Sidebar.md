@@ -1,4 +1,5 @@
 - [Home](home)
+- [Figma](Figma)
 - [React Prototype](React-Prototype)
 - [Community Calls](community-calls)
     - [Community Call #1](community-call-%231)
