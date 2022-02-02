@@ -11,7 +11,7 @@ More settings TBD.
 
 The config is split into the following sections: daemon, blockchain, messaging, logging, timeout, policy, payjoin, yield generator, and snicker.
 
-Only X and Y are relevant for Web UI users.
+The fee settings are probably the most relevant for regular users.
 
 
 ***
