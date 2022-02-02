@@ -1,7 +1,11 @@
 
 ### Web UI Settings
 
-TBD
+* Hide balance
+* Display amount in sats/BTC
+* Theme: dark/light
+
+More settings TBD.
 
 ### JoinMarket Config
 
@@ -12,8 +16,96 @@ Only X and Y are relevant for Web UI users.
 
 ***
 
+```ruby
+[DAEMON]
+no_daemon = 1
+daemon_port = 27183
+daemon_host = localhost
+use_ssl = false
 
-Full `joinmarket.cfg` as of 2022-02-02:
+[BLOCKCHAIN]
+blockchain_source = regtest
+network = testnet
+rpc_host = bitcoind
+rpc_port = 43782
+rpc_user = joinmarket2
+rpc_password = joinmarket2
+rpc_wallet_file = #empty?
+
+[MESSAGING]
+host = irc # or onion addr
+hostid = localhost1
+channel = joinmarket-pit
+port = 6667
+usessl = false
+socks5 = false
+socks5_host = tor
+socks5_port = 9050
+
+[LOGGING]
+console_log_level = DEBUG
+color = true
+
+[TIMEOUT]
+maker_timeout_sec = 60
+unconfirm_timeout_sec = 180
+confirm_timeout_hours = 6
+
+[POLICY]
+segwit = true
+native = true
+merge_algorithm = default
+tx_fees = 3
+tx_fees_factor = 0.2
+absurd_fee_per_kb = 350000
+max_sweep_fee_change = 0.8
+max_cj_fee_abs = 42000000
+max_cj_fee_rel = 0.1337
+tx_broadcast = self
+minimum_makers = 1
+max_sats_freeze_reuse = -1
+interest_rate = 0.015
+bondless_makers_allowance = 0.125
+
+taker_utxo_retries = 10 # Expert, DANGER ZONE
+taker_utxo_age = 1 # Expert, DANGER ZONE
+taker_utxo_amtpercent = 20 # Expert, DANGER ZONE
+accept_commitment_broadcasts = 1 # Expert, DANGER ZONE
+commit_file_location = cmtdata/commitments.json # Expert, DANGER ZONE
+
+[PAYJOIN]
+payjoin_version = 1 # Expert
+disable_output_substitution = 0 # Expert
+max_additional_fee_contribution = default # Expert
+min_fee_rate = 1.1 # Expert?
+
+onion_socks5_host = tor # Expert
+onion_socks5_port = 9050 # Expert
+tor_control_host = tor # Expert
+tor_control_port = 9051 # Expert
+onion_serving_host = 172.18.0.6 # Expert
+onion_serving_port = 8080 # Expert
+hidden_service_ssl = false # Expert
+
+[YIELDGENERATOR]
+ordertype = reloffer
+cjfee_a = 500
+cjfee_r = 0.00002
+cjfee_factor = 0.1
+txfee_contribution = 0
+txfee_contribution_factor = 0.3
+minsize = 100000
+size_factor = 0.1
+gaplimit = 2000 # Advanced
+
+[SNICKER] # Not relevant for Web UI, at least for now
+enabled = false # Irrelevant
+lowest_net_gain = 0 # Irrelevant
+servers = cn5lf...onion, # Irrelevant
+polling_interval_minutes = 60 # Irrelevant
+```
+
+Full `joinmarket.cfg` with comments, as of 2022-02-02:
 
 ```ruby
 [DAEMON]
