@@ -1,11 +1,11 @@
 
-# Web UI Settings
+### Web UI Settings
 
 TBD
 
-# JoinMarket Config
+### JoinMarket Config
 
-The config is split into the following sections: TODO
+The config is split into the following sections: daemon, blockchain, messaging, logging, timeout, policy, payjoin, yield generator, and snicker.
 
 Only X and Y are relevant for Web UI users.
 
