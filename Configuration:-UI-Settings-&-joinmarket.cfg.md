@@ -1,5 +1,19 @@
 
+# Web UI Settings
 
+TBD
+
+# JoinMarket Config
+
+The config is split into the following sections: TODO
+
+Only X and Y are relevant for Web UI users.
+
+
+***
+
+
+Full `joinmarket.cfg` as of 2022-02-02:
 
 ```
 [DAEMON]
