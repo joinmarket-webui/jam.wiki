@@ -15,7 +15,7 @@ Only X and Y are relevant for Web UI users.
 
 Full `joinmarket.cfg` as of 2022-02-02:
 
-```
+```ruby
 [DAEMON]
 #set to 1 to run the daemon service within this process;
 #set to 0 if the daemon is run separately (using script joinmarketd.py)
