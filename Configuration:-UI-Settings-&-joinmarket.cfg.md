@@ -13,8 +13,18 @@ The config is split into the following sections: daemon, blockchain, messaging, 
 
 The fee settings are probably the most relevant for regular users.
 
+As per [JoinMarket docs](https://github.com/JoinMarket-Org/JoinMarket-Docs/blob/master/High-level-design.md#the-configuration-file):
 
-***
+> Several parameters are to be included with the order, currently:
+> 
+> * `cjfee`: the amount, in percentage or satoshis, required for the Taker to pay the Maker.
+> * `txfee`: the contribution, in satoshis, that the Maker will contribute to the overall Bitcoin transaction fee. Note: this may be deprecated in future version.
+> * `minsize`: the minimum size of the coinjoin output, in satoshis, that the Maker will agree to.
+> * `maxsize`: the maximum size of the coinjoin output, in satoshis, that the Maker will agree to.
+> 
+> The exact syntax of the messages to broadcast orders is found in the [protocol doc](https://github.com/JoinMarket-org/joinmarket-docs/blob/master/Joinmarket-messaging-protocol.md).
+
+---
 
 ```ruby
 [DAEMON]
