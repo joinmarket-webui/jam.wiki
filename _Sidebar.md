@@ -9,3 +9,4 @@
     - [Community Call #5](community-call-%235)
     - [Community Call #6](community-call-%236)
     - [Community Call #7](community-call-%237)
+    - [Community Call #8](community-call-%238)
