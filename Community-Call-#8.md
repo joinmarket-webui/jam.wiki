@@ -1,7 +1,7 @@
-Resources for the community call on [BLOCKHEIGHT] (2022-02-08).
+Resources for the community call on 722,359 (2022-02-08).
 
 - 📹 Recording will be made available soon
-- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.m4w97ubd6yjh)
+- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.3bb3j38fl1hc)
 
 ## Additional Material
 
