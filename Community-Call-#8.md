@@ -6,7 +6,7 @@ Resources for the community call on [BLOCKHEIGHT] (2022-02-08).
 ## Additional Material
 
 - [Milestones](https://github.com/joinmarket-webui/joinmarket-webui/milestones?direction=asc&sort=title&state=open)
-- [Project Board](https://github.com/orgs/joinmarket-webui/projects/1/views/4) and [Table View](https://github.com/orgs/joinmarket-webui/projects/1/views/1)
+- [Project Board](https://github.com/orgs/joinmarket-webui/projects/1/views/4)
 
 ## Chat Log
 
