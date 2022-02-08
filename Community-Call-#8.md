@@ -11,5 +11,17 @@ Resources for the community call on [BLOCKHEIGHT] (2022-02-08).
 ## Chat Log
 
 ```
-TBD
+Gigi says:👏 
+17:07
+secondl1ght
+secondl1ght says:👏 
+secondl1ght says:👍 
+17:15
+me says:👏 
+17:34
+secondl1ght
+secondl1ght says:any other plug and play nodes looking to integrate? 
+secondl1ght says:myNode would be good too 
+secondl1ght says:👏 
+17:55
 ```
