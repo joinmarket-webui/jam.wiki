@@ -13,6 +13,3 @@ This is a place to document the weekly community calls and link any resources re
 
 Community calls are every two weeks on Tuesday, 17:00 CET.
 
----
-
-[![](https://i.imgur.com/UrweQcy.jpeg)](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
