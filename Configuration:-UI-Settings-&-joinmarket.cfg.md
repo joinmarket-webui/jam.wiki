@@ -7,6 +7,8 @@
 
 More settings TBD.
 
+See also [this comment](https://github.com/getumbrel/umbrel/pull/1216#issuecomment-1030928317) from waxwing.
+
 ### JoinMarket Config
 
 The config is split into the following sections: daemon, blockchain, messaging, logging, timeout, policy, payjoin, yield generator, and snicker.
