@@ -117,7 +117,7 @@ servers = cn5lf...onion, # Irrelevant
 polling_interval_minutes = 60 # Irrelevant
 ```
 
-Full `joinmarket.cfg` with comments, as of 2022-02-02:
+Full default `joinmarket.cfg` with comments, as of 2022-02-17:
 
 ```ruby
 [DAEMON]
@@ -139,41 +139,98 @@ use_ssl = false
 # When using bitcoin-rpc-no-history remember to increase the gap limit to scan for more addresses, try -g 5000
 # Use 'no-blockchain' to run the ob-watcher.py script in scripts/obwatch without current access
 # to Bitcoin Core; note that use of this option for any other purpose is currently unsupported.
-#blockchain_source = bitcoin-rpc
-blockchain_source = regtest
+blockchain_source = bitcoin-rpc
 # options: signet, testnet, mainnet
 # Note: for regtest, use network = testnet
-#network = mainnet
-network = testnet
-rpc_host = bitcoind
+network = mainnet
+rpc_host = localhost
 # default ports are 8332 for mainnet, 18443 for regtest, 18332 for testnet, 38332 for signet
-rpc_port = 43782
-rpc_user = joinmarket2
-rpc_password = joinmarket2
+rpc_port =
+
+# Use either rpc_user / rpc_password pair or rpc_cookie_file.
+rpc_user = bitcoin
+rpc_password = password
+#rpc_cookie_file =
+
+# rpc_wallet_file is Bitcoin Core wallet which is used for address and
+# transaction monitoring (it is watchonly, no private keys are stored there).
+# It must be created manually if does not exist, see docs/USAGE.md for more
+# information.
 rpc_wallet_file =
 
+## SERVER 1/4) Darkscience IRC (Tor, IP)
+################################################################################
 [MESSAGING:server1]
-host = irc
-hostid = localhost1
 channel = joinmarket-pit
-port = 6667
-usessl = false
-socks5 = false
-socks5_host = tor
-socks5_port = 9050
+port = 6697
+usessl = true
 
-#for tor
+# for traditional IP (default):
+host = irc.darkscience.net
+socks5 = false
+
+# for Tor (recommended as clearnet alternative):
+#host = darkirc6tqgpnwd3blln3yfv5ckl47eg7llfxkmtovrv7c7iwohhb6ad.onion
+#socks5 = true
+#socks5_host = localhost
+#socks5_port = 9050
+
+## SERVER 2/4) hackint IRC (Tor, IP)
+################################################################################
+[MESSAGING:server2]
+channel = joinmarket-pit
+
+# for traditional IP (default):
+host = irc.hackint.org
+port = 6697
+usessl = true
+socks5 = false
+
+# for Tor (recommended as clearnet alternative):
+#host = ncwkrwxpq2ikcngxq3dy2xctuheniggtqeibvgofixpzvrwpa77tozqd.onion
+#port = 6667
+#usessl = false
+#socks5 = true
+#socks5_host = localhost
+#socks5_port = 9050
+
+## SERVER 3/4) Anarplex IRC (Tor, IP)
+################################################################################
+[MESSAGING:server3]
+channel = joinmarket-pit
+
+# for traditional IP (default):
+host = agora.anarplex.net
+port = 14716
+usessl = true
+socks5 = false
+
+# for Tor (recommended as clearnet alternative):
 #host = vxecvd6lc4giwtasjhgbrr3eop6pzq6i5rveracktioneunalgqlwfad.onion
 #port = 6667
 #usessl = false
 #socks5 = true
+#socks5_host = localhost
+#socks5_port = 9050
+
+## SERVER 4/4) ILITA IRC (Tor - disabled by default)
+################################################################################
+#[MESSAGING:server4]
+#channel = joinmarket-pit
+#port = 6667
+#usessl = false
+#socks5 = true
+#socks5_host = localhost
+
+# for Tor (recommended):
+#host = ilitafrzzgxymv6umx2ux7kbz3imyeko6cnqkvy4nisjjj4qpqkrptid.onion
+#socks5_port = 9050
 
 [LOGGING]
 # Set the log level for the output to the terminal/console
 # Possible choices: DEBUG / INFO / WARNING / ERROR
 # Log level for the files in the logs-folder will always be DEBUG
-#console_log_level = INFO
-console_log_level = DEBUG
+console_log_level = INFO
 
 # Use color-coded log messages to help distinguish log levels?:
 color = true
@@ -243,13 +300,13 @@ max_sweep_fee_change = 0.8
 # market maker for a transaction. Both the limits given in
 # max_cj_fee_abs and max_cj_fee_rel must be exceeded in order
 # to not consider a certain offer.
-max_cj_fee_abs = 42000000
+#max_cj_fee_abs = x
 
 # Maximum relative coinjoin fee, in fractions of the coinjoin value
 # e.g. if your coinjoin amount is 2 btc (200000000 satoshi) and
 # max_cj_fee_rel = 0.001 (0.1%), the maximum fee allowed would
 # be 0.002 btc (200000 satoshi)
-max_cj_fee_rel = 0.1337
+#max_cj_fee_rel = x
 
 # the range of confirmations passed to the `listunspent` bitcoind RPC call
 # 1st value is the inclusive minimum, defaults to one confirmation
@@ -281,14 +338,14 @@ max_cj_fee_rel = 0.1337
 # or terminal) via some other channel. It is not recommended to choose this
 # option when running schedules/tumbler.
 
-tx_broadcast = self
+tx_broadcast = random-peer
 
 # If makers do not respond while creating a coinjoin transaction,
 # the non-responding ones will be ignored. This is the minimum
 # amount of makers which we are content with for the coinjoin to
 # succeed. Less makers means that the whole process will restart
 # after a timeout.
-minimum_makers = 1
+minimum_makers = 4
 
 # Threshold number of satoshis below which an incoming utxo
 # to a reused address in the wallet will be AUTOMATICALLY frozen.
@@ -322,11 +379,11 @@ bondless_makers_allowance = 0.125
 # number of retries allowed for a specific utxo, to prevent DOS/snooping.
 # Lower settings make snooping more expensive, but also prevent honest users
 # from retrying if an error occurs.
-taker_utxo_retries = 10
+taker_utxo_retries = 3
 
 # number of confirmations required for the commitment utxo mentioned above.
 # this effectively rate-limits a snooper.
-taker_utxo_age = 1
+taker_utxo_age = 5
 
 # percentage of coinjoin amount that the commitment utxo must have
 # as a minimum BTC amount. Thus 20 means a 1BTC coinjoin requires the
@@ -378,19 +435,19 @@ min_fee_rate = 1.1
 
 # for payjoins as sender (i.e. client) to hidden service endpoints,
 # the socks5 configuration:
-onion_socks5_host = tor
+onion_socks5_host = localhost
 onion_socks5_port = 9050
 
 # for payjoin onion service creation:
 # the tor control configuration:
-tor_control_host = tor
+tor_control_host = localhost
 # or, to use a UNIX socket
 # control_host = unix:/var/run/tor/control
 tor_control_port = 9051
 # the host/port actually serving the hidden service
 # (note the *virtual port*, that the client uses,
 # is hardcoded to 80):
-onion_serving_host = 172.18.0.6
+onion_serving_host = 127.0.0.1
 onion_serving_port = 8080
 
 # in some exceptional case the HS may be SSL configured,
@@ -424,7 +481,7 @@ minsize = 100000
 # [fraction, 0-1] / variance around all offer sizes. Ex: 500k minsize, 0.1 var = 450k-550k
 size_factor = 0.1
 
-gaplimit = 2000
+gaplimit = 6
 
 [SNICKER]
 
