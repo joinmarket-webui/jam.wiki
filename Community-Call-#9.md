@@ -5,12 +5,13 @@ Resources for the community call scheduled for 2022-02-22.
 
 ## Rough Agenda
 
-* Celebration of v0.0.3 🎉
-* Roadmap 
+* Celebration of [v0.0.3](https://github.com/joinmarket-webui/joinmarket-webui/releases/tag/v0.0.3) 🎉
+* [Roadmap](https://github.com/joinmarket-webui/joinmarket-webui/milestones?direction=asc&sort=title&state=open)
 * Discussion on mixdepths, privacy analysis & visualizations
-* Integrations, testing & bugs
+* [Integrations](https://github.com/joinmarket-webui/joinmarket-webui/issues?q=label%3Aintegration)
+* Testing & bug hunting
+* i18n
 * Documentation
-
 
 ## Additional Material
 
