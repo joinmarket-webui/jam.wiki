@@ -12,6 +12,7 @@ Resources for the community call scheduled for 2022-02-22.
 * Testing & bug hunting
 * i18n
 * Documentation
+* Name?
 
 ## Additional Material
 
