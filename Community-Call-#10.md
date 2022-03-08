@@ -5,7 +5,8 @@ Resources for the community call at 726,433 (2022-03-08).
 
 ## Rough Agenda
 
-* TBD
+* Go through current state of the UI
+* Define next priorities
 
 ## Additional Material
 
