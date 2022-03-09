@@ -1,7 +1,7 @@
 Resources for the community call at 726,433 (2022-03-08).
 
 - 📹 Recording: [YouTube](https://youtu.be/xrYEg4T0dbM), [BitcoinTV](https://bitcointv.com/w/kwynCtKSJJYFrRLRg2DuFa)
-- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.sfcp7h8b7h7a)
+- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.yhtii6mc4eda)
 
 ## Rough Agenda
 
