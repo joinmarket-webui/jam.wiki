@@ -27,7 +27,7 @@ Organization:
 * [Telegram Group 💬](https://t.me/JoinMarketWebUI)
 
 Code:
-* [React prototype](React-Prototype) 🧑‍💻
+* [Jam repository @ GitHub](https://github.com/joinmarket-webui/joinmarket-webui)
 * [JSON-RPC API documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JSON-RPC-API-using-jmwalletd.md)
 
 Design:
