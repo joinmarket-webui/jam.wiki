@@ -1,8 +1,10 @@
+Brainstorm and concept session.
 
 * When? [Wednesday, March 16, 16:00 CET](https://everytimezone.com/s/f3a48f5d)
 * Where? https://meet.jit.si/AccurateMixdepthRepresentation
 
-Links
+**Links**
+
 * [Mixdepth Concepts in Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3384%3A75311)
 * [Privacy Levels PR](https://github.com/joinmarket-webui/joinmarket-webui/pull/51)
 
