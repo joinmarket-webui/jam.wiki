@@ -5,8 +5,10 @@ Brainstorm and concept session.
 
 **Links**
 
-* [Mixdepth Concepts in Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3384%3A75311)
+* [Mixdepth Concepts (Accounts / Layers) in Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3384%3A75311)
+* [Mixdepth "Jar" in Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3350%3A70606)
 * [Privacy Levels PR](https://github.com/joinmarket-webui/joinmarket-webui/pull/51)
+* [Images by Adam](https://github.com/AdamISZ/JMPrivacyAnalysis/tree/master/images)
 
 ### Current Situation (v0.0.4)
 
