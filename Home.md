@@ -40,6 +40,7 @@ Tutorials:
 * [German tutorial on JoinMarketQt](https://youtu.be/DED4wlNu-L4)
 
 Other resources:
+* [A private flow through JoinMarket](https://github.com/openoms/bitcoin-tutorials/blob/privateflow/joinmarket/joinmarket_private_flow.md)
 * [JoinMarket presentation](https://youtu.be/hwmvZVQ4C4M) at Understanding Bitcoin
 * [Twitter thread by @zndtoshi](https://twitter.com/zndtoshi/status/1191799199119134720?s=20) that goes through the JoinMarketQt UI
 * [@openoms talking JoininBox](https://youtu.be/QXUGg45CWLo?t=1544) and JM in general (about 20min)
