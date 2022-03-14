@@ -1,3 +1,7 @@
+The below is outdated, please refer to the documentation in GitHub: https://github.com/joinmarket-webui/joinmarket-webui
+
+---
+
 There is a Web UI prototype, written in React, which has some initial functionality. The prototype builts upon work done by [Shobhitaa](https://github.com/shobhitaa), [Abhishek](https://github.com/abhishek0405), and [Adam](https://github.com/AdamISZ) (waxwing) himself. The screenshots below are from [Dennis' branch](https://github.com/dennisreimann/jm-web-client), commit [ba26cf637076444c7fadc82f6538eee5bd3b796a](https://github.com/dennisreimann/jm-web-client/commit/ba26cf637076444c7fadc82f6538eee5bd3b796a).
 
 GitHub repository: [joinmarket-webui/jm-web-client](https://github.com/joinmarket-webui/jm-web-client)
