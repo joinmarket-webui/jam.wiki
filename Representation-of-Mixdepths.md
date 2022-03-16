@@ -42,11 +42,9 @@ The following representation might give a better idea, but it is quite clumsy an
 * All chainalysis is based on heuristics
 * Bitcoin privacy is based on breaking these heuristics
 * Game of cat & mouse, game of probabilities
-
 * Mixdepths are confusing and hard to understand
 * Mixdepths do not correlate to "privacy levels" directly
 * You can only say something about a UTXO's privacy
-
 * Question: do we want to provide a general-purpose interface, or can we make certain assumptions?
 * Providing additional tools that show UTXO privacy is desirable, but out-of-scope for the Web UI project
 
