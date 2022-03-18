@@ -2,7 +2,7 @@ Brainstorm and concept session.
 
 * When? [Wednesday, March 16, 16:00 CET](https://everytimezone.com/s/f3a48f5d)
 * Where? https://meet.jit.si/AccurateMixdepthRepresentation
-* Recording: [BitcoinTV](https://bitcointv.com/w/xgThMxAAapCy1wtU8GZD67)
+* Recording: [BitcoinTV](https://bitcointv.com/w/xgThMxAAapCy1wtU8GZD67), [YouTube](https://youtu.be/zkqkfmM4670)
 
 **Links**
 
