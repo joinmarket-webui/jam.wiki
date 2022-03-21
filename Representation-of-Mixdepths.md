@@ -62,8 +62,8 @@ The following representation might give a better idea, but it is quite clumsy an
 
 ### Next steps
 
-* Everyone: Sleep on it, see what actionable chunks can be defined for the next releases
-* Gigi: Do user surveys on Telegram & Twitter
+* ✅ Everyone: Sleep on it, see what actionable chunks can be defined for the next releases
+* ⏳ Gigi: Do user surveys on Telegram & Twitter
 * ✅ Edi: Iterate on the "zoom" view of the wallet view, i.e.: Wallet Balance -[expand]-> Mixdepths -[expand]-> UTXOs. Done, see [Figma](https://www.figma.com/proto/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?page-id=2850%3A67638&node-id=3523%3A76038&viewport=367%2C48%2C0.08&scaling=min-zoom&starting-point-node-id=3523%3A76038&show-proto-sidebar=1)
 
 ### Chat Log
