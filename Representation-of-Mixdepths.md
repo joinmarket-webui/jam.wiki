@@ -54,7 +54,7 @@ The following representation might give a better idea, but it is quite clumsy an
 * Goal: do not show mixdepths to the user, unless absolutely necessary
 * Mixdepths are JoinMarket-internal constructs
 * Caveat: JoinMarket will not allow you to spend across mixdepths<sup>[1](#mixdepth)</sup>
-, thus if you absolutely have to spend across mixdepths, multiple transactions will have to be created, which will be more expensive
+, thus if you absolutely have to spend across mixdepths, multiple transactions will have to be created, which will be more expensive and more than one destination address has to be provided
 
 ---
 
