@@ -1,4 +1,4 @@
-Resources for the community call today (2022-03-22, [17:00 CET](https://everytimezone.com/s/ec419784)).
+Resources for the community call today 728,533 (2022-03-22, [17:00 CET](https://everytimezone.com/s/ec419784)).
 
 - ☎️ Room: [Jitsi](https://meet.jit.si/JoinMarketWebUI11)
 - 📹 Recording: TBD
