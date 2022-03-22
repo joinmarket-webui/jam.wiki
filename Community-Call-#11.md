@@ -7,8 +7,8 @@ Resources for the community call today (2022-03-22, [17:00 CET](https://everytim
 ## Rough Agenda
 
 - [User Survey](https://twitter.com/dergigi/status/1506200933709094912?s=20&t=Egxf7peyWOL-vtGCsTLmUA)
-- [Representation (and naming) of Mixdepths](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths)
-- [Open PRs](https://github.com/joinmarket-webui/joinmarket-webui/pulls)
+- [Representation (and naming) of Mixdepths](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths) (and language in general)
+- Merged & [open PRs](https://github.com/joinmarket-webui/joinmarket-webui/pulls)
 - Priorities, [next versions](https://github.com/joinmarket-webui/joinmarket-webui/milestones?direction=asc&sort=title&state=open)
 
 ## Additional Material
