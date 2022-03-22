@@ -12,6 +12,7 @@ Resources for the community call at 726,433 (2022-03-08).
 
 - [Milestones](https://github.com/joinmarket-webui/joinmarket-webui/milestones?direction=asc&sort=title&state=open)
 - [Project Board](https://github.com/orgs/joinmarket-webui/projects/1/views/4)
+- [Representation of Mixdepths](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths)
 
 ## Chat Log
 
