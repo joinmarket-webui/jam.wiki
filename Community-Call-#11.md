@@ -13,6 +13,7 @@ Resources for the community call today 728,533 (2022-03-22, [17:00 CET](https://
 
 ## Additional Material
 
+- [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3451%3A75816)
 - [Milestones](https://github.com/joinmarket-webui/joinmarket-webui/milestones?direction=asc&sort=title&state=open)
 - [Project Board](https://github.com/orgs/joinmarket-webui/projects/1/views/4)
 
