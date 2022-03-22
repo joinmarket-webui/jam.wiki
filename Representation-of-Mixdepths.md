@@ -63,8 +63,15 @@ The following representation might give a better idea, but it is quite clumsy an
 ### Next steps
 
 * ✅ Everyone: Sleep on it, see what actionable chunks can be defined for the next releases
-* ⏳ Gigi: Do user surveys on Telegram & Twitter
+* ✅ Gigi: Do user surveys on Telegram & Twitter. Done, see [Twitter](https://twitter.com/dergigi/status/1506200933709094912).
 * ✅ Edi: Iterate on the "zoom" view of the wallet view, i.e.: Wallet Balance -[expand]-> Mixdepths -[expand]-> UTXOs. Done, see [Figma](https://www.figma.com/proto/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?page-id=2850%3A67638&node-id=3523%3A76038&viewport=367%2C48%2C0.08&scaling=min-zoom&starting-point-node-id=3523%3A76038&show-proto-sidebar=1)
+
+### Follow-up Thoughts
+
+Gigi: Now that I think of it, "jars" wouldn't be a terrible name for "mixdepths" 😂
+
+![Jars](https://user-images.githubusercontent.com/109058/159480354-c46bb149-442f-4dbd-9ce5-a3f8913c8e34.jpg)
+
 
 ### Chat Log
 
