@@ -1,6 +1,6 @@
 Resources for the community call today 728,533 (2022-03-22, [17:00 CET](https://everytimezone.com/s/ec419784)).
 
-- 📹 Recording: [YouTube](https://youtu.be/tSr6BmgHBQA), BitcoinTV
+- 📹 Recording: [YouTube](https://youtu.be/tSr6BmgHBQA), [BitcoinTV](https://bitcointv.com/w/qabrWFrSaW6vBogRCv96KM)
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.k103wx5q290f)
 
 ## Rough Agenda
