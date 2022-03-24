@@ -1,5 +1,7 @@
 Keep in mind that these polls have a certain bias, given our respective audiences.
 
+Additional comments and responses by users are at the bottom of this page. 
+
 ### 2021-07-07 Twitter survey by openoms 
 
 * Link to tweet: https://twitter.com/openoms/status/1412803481854001155
@@ -18,3 +20,10 @@ Keep in mind that these polls have a certain bias, given our respective audience
 ![Screenshot 2022-03-24 at 11-17-53 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895176-af8f4985-48b1-4dfb-bf0f-c04899bc0ed6.png)
 ![Screenshot 2022-03-24 at 11-17-58 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895217-0207d850-8384-49c7-b75d-ba3278a6ba2e.png)
 
+Comments and responses outside of the polls:
+
+* ["I don't understand how it works"](https://twitter.com/JohnBittersweet/status/1506353424299966467?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
+* ["Lack of privacy. It isn’t zerolink."](https://twitter.com/maxtannahill/status/1506255618629246980?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
+* ["[Too hard to] setup."](https://twitter.com/Pete_Winn/status/1506227733596340231?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
+* ["Took one look at the GitHub page and was like ok, so what do I do here?"](https://twitter.com/HashAndSats/status/1506211732234162176?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
+* ["The UX is what was challenging to continue the process."](https://twitter.com/Sooly_Kobayashi/status/1506209328608559108?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
