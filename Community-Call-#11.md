@@ -5,7 +5,7 @@ Resources for the community call today 728,533 (2022-03-22, [17:00 CET](https://
 
 ## Rough Agenda
 
-- [User Survey](https://twitter.com/dergigi/status/1506200933709094912?s=20&t=Egxf7peyWOL-vtGCsTLmUA)
+- [User Surveys](https://github.com/joinmarket-webui/joinmarket-webui/wiki/User-Surveys)
 - [Representation (and naming) of Mixdepths](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths) (and language in general)
 - --> See [Edi's Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3451%3A75816)
 - Merged & [open PRs](https://github.com/joinmarket-webui/joinmarket-webui/pulls)
