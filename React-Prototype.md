@@ -1,4 +1,4 @@
-The below is outdated, please refer to the documentation in GitHub: https://github.com/joinmarket-webui/joinmarket-webui
+⚠️❗ The below is outdated, please refer to the documentation in GitHub: https://github.com/joinmarket-webui/joinmarket-webui
 
 ---
 
