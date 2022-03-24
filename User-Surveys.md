@@ -2,10 +2,14 @@ Keep in mind that these polls have a certain bias, given our respective audience
 
 ### 2021-07-07 Twitter survey by openoms 
 
+* Link to tweet: https://twitter.com/openoms/status/1412803481854001155
+
 ![Screenshot 2022-03-24 at 11-20-15 openoms on Twitter](https://user-images.githubusercontent.com/109058/159895370-08c4075a-38a1-43c8-948c-40c7b25ccbb6.png)
 
 
 ### 2022-03-22 Twitter survey by Gigi
+
+* Link to tweet thread: https://twitter.com/dergigi/status/1506200933709094912
 
 ![Screenshot 2022-03-24 at 11-17-18 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159894975-a123d420-225d-4c32-a49b-6c7fbd65a3a3.png)
 ![Screenshot 2022-03-24 at 11-17-26 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895101-22ab1d4a-6be1-4746-8166-b79e15de0fef.png)
