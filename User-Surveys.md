@@ -1,8 +1,9 @@
-
+Keep in mind that these polls have a certain bias, given our respective audiences.
 
 ### 2021-07-07 Twitter survey by openoms 
 
-![Screenshot 2022-03-24 at 11 15 39](https://user-images.githubusercontent.com/109058/159894581-7b2d04d1-df62-442b-9b68-f07027c4fe30.png)
+![Screenshot 2022-03-24 at 11-20-15 openoms on Twitter](https://user-images.githubusercontent.com/109058/159895370-08c4075a-38a1-43c8-948c-40c7b25ccbb6.png)
+
 
 ### 2022-03-22 Twitter survey by Gigi
 
