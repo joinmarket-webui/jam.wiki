@@ -27,3 +27,4 @@ Comments and responses outside of the polls:
 * ["[Too hard to] setup."](https://twitter.com/Pete_Winn/status/1506227733596340231?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
 * ["Took one look at the GitHub page and was like ok, so what do I do here?"](https://twitter.com/HashAndSats/status/1506211732234162176?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
 * ["The UX is what was challenging to continue the process."](https://twitter.com/Sooly_Kobayashi/status/1506209328608559108?s=20&t=L6Z70pNJDDesORhsMw6Rtg)
+* ["Frankly, I never use the tumbler even though I know that's the most powerful"](https://twitter.com/Sosthene___/status/1506546323318784001?s=19)
