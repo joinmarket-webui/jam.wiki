@@ -1,0 +1,15 @@
+
+
+### 2021-07-07 Twitter survey by openoms 
+
+![Screenshot 2022-03-24 at 11 15 39](https://user-images.githubusercontent.com/109058/159894581-7b2d04d1-df62-442b-9b68-f07027c4fe30.png)
+
+### 2022-03-22 Twitter survey by Gigi
+
+![Screenshot 2022-03-24 at 11-17-18 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159894975-a123d420-225d-4c32-a49b-6c7fbd65a3a3.png)
+![Screenshot 2022-03-24 at 11-17-26 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895101-22ab1d4a-6be1-4746-8166-b79e15de0fef.png)
+![Screenshot 2022-03-24 at 11-17-31 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895134-28022aac-433a-4b27-8e16-9100576adf91.png)
+![Screenshot 2022-03-24 at 11-17-48 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895152-e4fd7bc5-d48a-4000-87a6-04a5a1d6c1a5.png)
+![Screenshot 2022-03-24 at 11-17-53 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895176-af8f4985-48b1-4dfb-bf0f-c04899bc0ed6.png)
+![Screenshot 2022-03-24 at 11-17-58 Gigi ⚡🧡 on Twitter](https://user-images.githubusercontent.com/109058/159895217-0207d850-8384-49c7-b75d-ba3278a6ba2e.png)
+
