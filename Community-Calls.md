@@ -15,6 +15,7 @@ See the individual pages for details:
   - [Community Call #9](community-call-%239)
   - [Community Call #10](community-call-%2310)
   - [Community Call #11](community-call-%2311)
+  - [Community Call #12](community-call-%2312)
 
 🔗 We have a Google doc with a rough schedule and some other notes: [📝 JoinMarket Web UI Project](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
 
