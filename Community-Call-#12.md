@@ -5,7 +5,7 @@ Resources for the community call today (2022-04-05, [17:00 CET](https://everytim
 
 ## Rough Agenda
 
-- Tumbler: technical details, how to implement it best?
+- Tumbler: technical details, how to implement it best? (See [Chris Belcher's comment](https://github.com/joinmarket-webui/joinmarket-webui/issues/179#issuecomment-1079776965))
 - Edi: How to make tumbler log visually appealing
 - TODO
 
