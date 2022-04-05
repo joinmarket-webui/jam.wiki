@@ -2,7 +2,7 @@ Resources for the community call today (2022-04-05, [17:00 CET](https://everytim
 
 - 📹 Recording: TBD
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.k103wx5q290f)
-- Where? [Jitsi Room](https://meet.jit.si/JoinMarketWebUI12)
+- Where? [Jitsi Room](https://meet.jit.si/JamJamJam12)
 
 ## Rough Agenda
 
