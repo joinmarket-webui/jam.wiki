@@ -19,5 +19,59 @@ Resources for the community call today (2022-04-05, [17:00 CET](https://everytim
 ## Chat Log
 
 ```
-TBD
+Chat
+Chat
+Polls
+Daniel
+Daniel says:hey guys! 
+Daniel says:current tumbler alsways sweeps 
+17:10
+me says:
+https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JOINMARKET-QT-GUIDE.md#tumbler
+ 
+17:17
+Daniel
+Daniel says:i'm woefully unprepared honestly. will think through this again tomorrow and give feedback in figma/github tomorrow. 
+17:22
+me says:
+https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/scripts/tumbler.py
+ 
+17:26
+edi
+edi says:
+https://github.com/openoms/bitcoin-tutorials/blob/master/joinmarket/joinmarket_private_flow.md#running-the-tumbler
+ 
+edi says:
+https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/tumblerguide.md#example-tumbling-into-your-wallet-after-buying-from-an-exchange-to-improve-privacy
+ 
+edi says:about restarting: 
+https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/tumblerguide.md#restarts
+ 
+17:31
+Daniel
+Daniel says:good points 
+Daniel says:side effect of server component: redoing integrations on the different nodes 
+Daniel says:i.e. raspiblitz, umbrel, etc 
+Daniel says:we can change individual settings on the fly via api calls 
+Daniel says:thanks very helpful insights openoms! 
+17:55
+tbk
+tbk says:👍 
+17:55
+me says:+1, thank you! 
+17:55
+Fellow Jitster
+Fellow Jitster says:👏 
+17:59
+me says:👏 
+17:59
+edi
+edi says:👏 
+17:59
+Christoph
+Christoph says:👏 
+17:59
+tbk
+tbk says:👏 
+18:01
 ```
