@@ -7,6 +7,7 @@ Resources for the community call today (2022-04-05, [17:00 CET](https://everytim
 
 - Tumbler: technical details, how to implement it best?
 - Edi: How to make tumbler log visually appealing
+- TODO
 
 ## Additional Material
 
