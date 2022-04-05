@@ -1,6 +1,6 @@
 Resources for the community call at 730,567 (2022-04-05, [17:00 CET](https://everytimezone.com/s/4e705287)).
 
-- 📹 Recording: [YouTube](https://youtu.be/nF--7rU4OXw), BitcoinTV
+- 📹 Recording: [YouTube](https://youtu.be/nF--7rU4OXw), [BitcoinTV](https://bitcointv.com/w/iuTzoVvgW3r317MHDSwy7R)
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.njonyhxsgoeo)
 
 ## Rough Agenda
