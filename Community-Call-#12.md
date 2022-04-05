@@ -16,5 +16,5 @@ Resources for the community call today (2022-04-05, [17:00 CET](https://everytim
 ## Chat Log
 
 ```
-
+TBD
 ```
