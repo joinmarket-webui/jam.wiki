@@ -10,10 +10,11 @@ Resources for the community call at 730,567 (2022-04-05, [17:00 CET](https://eve
 
 ## Additional Material
 
-- Figma: Tumbler Screens
-- Bitcoin Wiki: [JoinMarket/Tumbler](https://en.bitcoin.it/wiki/JoinMarket#Tumbler)
+- Figma: [Tumbler Screens](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3451%3A75816)
+- [Tumbler Guide](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/tumblerguide.md#schedules-transaction-lists)
 - [JoinMarket QT Guide: Tumbler](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JOINMARKET-QT-GUIDE.md)
-- 
+- Bitcoin Wiki: [JoinMarket/Tumbler](https://en.bitcoin.it/wiki/JoinMarket#Tumbler)
+- Tumbler script: [tumbler.py](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/scripts/tumbler.py)
 
 ## Chat Log
 
