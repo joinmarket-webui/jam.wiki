@@ -72,6 +72,14 @@ Gigi: Now that I think of it, "jars" wouldn't be a terrible name for "mixdepths"
 
 ![Jars](https://user-images.githubusercontent.com/109058/159480354-c46bb149-442f-4dbd-9ce5-a3f8913c8e34.jpg)
 
+[Edi's Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3982%3A73415):
+
+<img width="325" alt="Screenshot 2022-04-19 at 17 25 54" src="https://user-images.githubusercontent.com/109058/164040741-35c6a727-6c51-4f38-a581-9fef05d001c2.png">
+
+![a shelf with 5 jars](https://user-images.githubusercontent.com/109058/164040872-45f62c6b-d6ef-4890-a902-1eb91eac8df3.png)
+
+![a shelf with 5 jars(1)](https://user-images.githubusercontent.com/109058/164040880-650f5cb3-ee53-40b1-b34b-7b9421d03cbf.png)
+
 
 ### Chat Log
 
