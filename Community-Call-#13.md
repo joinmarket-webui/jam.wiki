@@ -5,15 +5,15 @@ Resources for the community call on 732,563 (2022-04-19, [17:00 CET](https://eve
 
 ## Rough Agenda
 
-- Tumbler progress (see [issue](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239), PR soon!)
+- Tumbler/scheduler progress (see [issue](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239), PR soon!)
 - Representation of mixdepths: [Jars? Jars!](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3988%3A75908)
 - [Cheatsheet](https://github.com/joinmarket-webui/joinmarket-webui/pull/211)
 
 ## Additional Material
 
-- https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239
-- https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths
-- https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3988%3A75908
+- [Scheduled Transactions](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239)
+- [Representation of mixdepths](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths)
+- [Jar concept by Edi](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=3988%3A75908)
 - [Open issues](https://github.com/joinmarket-webui/joinmarket-webui/issues)
 - [Good first issue](https://github.com/joinmarket-webui/joinmarket-webui/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
