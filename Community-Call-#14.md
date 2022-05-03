@@ -1,4 +1,4 @@
-Resources for the community call on XXX,XXX (2022-05-03, 17:00 CET).
+Resources for the community call on 734,729 (2022-05-03, 17:00 CET).
 
 - 📹 Recording: TBD
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.ijexw0hzxnbz)
