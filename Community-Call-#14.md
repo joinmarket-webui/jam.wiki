@@ -1,6 +1,6 @@
-Resources for the community call on 734,729 (2022-05-03, 17:00 CET).
+Resources for the community call on 734,729.
 
-- 📹 Recording: TBD
+- 📹 Recording: [YouTube](https://youtu.be/Rh6sfSK1Mn4), BitcoinTV
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.kh8lcc3ayo6m)
 
 ## Rough Agenda
