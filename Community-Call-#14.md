@@ -5,7 +5,7 @@ Resources for the community call on XXX,XXX (2022-05-03, 17:00 CET).
 
 ## Rough Agenda
 
-- Tumbler/scheduler progress (see [issue](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239) and related [PR](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1252))
+- Tumbler/scheduler ~progress~ **merged!** (see [issue](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239) and related [PR](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1252))
 - Next steps, next versions - see [Rough Roadmap](https://github.com/joinmarket-webui/joinmarket-webui/issues/233) by Edi
 - Removal of "privacy levels" aka shields
 
