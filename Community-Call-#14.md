@@ -8,7 +8,7 @@ Resources for the community call on XXX,XXX (2022-05-03, 17:00 CET).
 - Tumbler/scheduler ~progress~ **merged!** (see [issue](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/1239) and related [PR](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1252))
 - wizard for scheduled tx aka tumbler by Christoph
 - Removal of "privacy levels" aka shields
-- Next steps, next versions - see [Rough Roadmap](https://github.com/joinmarket-webui/joinmarket-webui/issues/233) by Edi
+- Next steps, next versions - see [Rough Roadmap](https://github.com/joinmarket-webui/joinmarket-webui/issues/233) by Edi and [project board](https://github.com/orgs/joinmarket-webui/projects/1/views/5) right now
 
 ## Additional Material
 
