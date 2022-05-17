@@ -1,6 +1,6 @@
 Resources for the community call on 736,795.
 
-- 📹 Recordings TBD
+- 📹 Recordings: [YouTube](https://youtu.be/sgNTtX08hSM), BitcoinTV
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.dc8lm17flauw)
 
 ## Rough Agenda
