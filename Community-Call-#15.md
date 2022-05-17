@@ -18,5 +18,85 @@ Resources for the community call on [Tue May 17, 17:00 CET](https://everytimezon
 ## Chat Log
 
 ```
-TBD
+Daniel
+Daniel says:👍 
+17:09
+me says:
+https://github.com/joinmarket-webui/joinmarket-webui/wiki/community-call-%2315
+ 
+me says:
+https://github.com/joinmarket-webui/joinmarket-webui/pull/277
+ 
+17:11
+edi
+edi says:noted 
+17:17
+Christoph
+Christoph says:Looking good. 
+17:19
+tbk
+tbk says:Orderbook parsing (prototype): 
+https://github.com/joinmarket-webui/joinmarket-webui/commit/0e4da523dfc216d0358e4c1b93bd5f8cd9753016
+ 
+17:43
+Daniel
+Daniel says:👏 
+17:43
+me says:👏 
+17:44
+openoms
+openoms says:👏 
+17:45
+Christoph
+Christoph says:👏 
+17:45
+tbk
+tbk says:👍 
+17:47
+Christoph
+Christoph says:I don't have anything specific to chat about. 
+17:46
+edi
+edi says:damn 
+edi says:i talked 
+17:46
+Christoph
+Christoph says:We will. 
+17:46
+edi
+edi says:so: i noted everythin 
+edi says:screens will come, was swamped with work 
+edi says:1. JAM
+2. fidelity
+3. Jars 
+17:47
+Daniel
+Daniel says:That will benefit our target audience (newbies)! 
+Daniel says:👍 
+Daniel says:
+https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/USAGE.md#fee-settings
+ 
+18:03
+openoms
+openoms says:Apologies, need to jump! Was great to be here and very nice work everyone! 
+18:03
+Daniel
+Daniel says:Thanks openoms! 
+18:03
+tbk
+tbk says:👏 
+tbk says:👍 
+18:05
+openoms
+openoms says:Thank you all! 
+openoms says:👏 
+18:03
+Christoph
+Christoph says:👍 
+18:04
+edi
+edi says:👏 
+18:04
+Christoph
+Christoph says:👏 
 ```
