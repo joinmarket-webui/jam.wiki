@@ -5,8 +5,8 @@ Resources for the community call on 736,795.
 
 ## Rough Agenda
 
-- Jam Scheduler progress (see screenshots below)
-- Next steps: Fidelity Bonds, "Jars"
+- [Jam Scheduler](https://github.com/joinmarket-webui/joinmarket-webui/pull/262) progress (see screenshots below)
+- Next steps: [Fidelity Bonds](https://github.com/joinmarket-webui/joinmarket-webui/issues/31), ["Jars"](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths)
 
 ## Additional Material
 
