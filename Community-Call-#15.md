@@ -11,8 +11,8 @@ Resources for the community call on [Tue May 17, 17:00 CET](https://everytimezon
 
 ## Additional Material
 
-!()[https://user-images.githubusercontent.com/109058/168779678-f93b1d06-80cc-4bc8-b1f9-25122dd1738d.png]
-!()[https://user-images.githubusercontent.com/109058/168779682-b8afb4f1-6977-447e-9490-a6dfc4bdf1e3.png]
+![](https://user-images.githubusercontent.com/109058/168779678-f93b1d06-80cc-4bc8-b1f9-25122dd1738d.png)
+![](https://user-images.githubusercontent.com/109058/168779682-b8afb4f1-6977-447e-9490-a6dfc4bdf1e3.png)
 
 - TBD
 
