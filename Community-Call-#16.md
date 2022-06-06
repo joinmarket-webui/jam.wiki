@@ -5,12 +5,15 @@ Resources for the community call on 738,738.
 
 ## Rough Agenda
 
-- [Jam Scheduler](https://github.com/joinmarket-webui/joinmarket-webui/pull/262) progress (see screenshots below)
+- [Jam's Jars](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/?node-id=2850%3A71655)
 - Next steps: [Fidelity Bonds](https://github.com/joinmarket-webui/joinmarket-webui/issues/31), ["Jars"](https://github.com/joinmarket-webui/joinmarket-webui/wiki/Representation-of-Mixdepths)
 
 ## Additional Material
 
-TBD
+![2022-06-06 13 43 14](https://user-images.githubusercontent.com/109058/172154340-16bf90de-a7f3-4c4f-a5ce-a876305cfb48.jpg)
+
+<img width="510" alt="Screenshot 2022-06-06 at 12 30 31" src="https://user-images.githubusercontent.com/109058/172154350-b8037cff-363c-458c-bf7c-fc14702ebdeb.png">
+
 
 ## Chat Log
 
