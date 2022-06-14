@@ -16,7 +16,7 @@ Resources for the community call @ 740,770
 - [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=2850%3A67638)
 - [Fidelity Bonds Concept (click dummy)](https://www.figma.com/proto/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?page-id=2850%3A67638&node-id=2850%3A71655&viewport=48,-1032,0.23&scaling=min-zoom&starting-point-node-id=2850%3A71655&show-proto-sidebar=1)
 - JoinMarket's [Fidelity Bond documentation](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/fidelity-bonds.md)
-- JoinMarket ClientServer: [RPC API PR #1307](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1307)
+- JoinMarket backend: [RPC API PR #1307](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1307)
 
 
 ## Chat Log
