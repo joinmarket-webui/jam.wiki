@@ -18,4 +18,4 @@
     - [Community Call #14](community-call-%2314)
     - [Community Call #15](community-call-%2315)
     - [Community Call #16](community-call-%2316)
-    - [Community Call #16](community-call-%2317)
+    - [Community Call #17](community-call-%2317)
