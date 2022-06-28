@@ -1,4 +1,5 @@
 - [Home](home)
+- [Docs](https://joinmarket-webui.github.io/jamdocs/)
 - [Figma](Figma)
 - [GitHub](https://github.com/joinmarket-webui/joinmarket-webui)
 - [Community Calls](community-calls)
