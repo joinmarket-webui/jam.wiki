@@ -1,5 +1,6 @@
 Resources for the community call on Tuesday, 28th of June @ 17:00 CET.
 
+- ☎️👉 [Jitsi](https://meet.jit.si/JamJamJamCommunityCall18)
 - 📹 Recordings: TBD
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/): TBD
 
