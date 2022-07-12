@@ -16,7 +16,7 @@ Resources for the community call on July 12th @ 17:00 CET.
 
 ## Additional Material
 
-- TBD
+- [jamdocs.org](http://jamdocs.org)
 
 
 ## Chat Log
