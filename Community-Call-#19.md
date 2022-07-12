@@ -7,9 +7,10 @@ Resources for the community call on July 12th @ 17:00 CET.
 
 - Daniel: Fidelity Bond improvements
 - TBK: Remaining technical issues (Tor, Docker, etc.)
-- TBD
+- Call for testing!
 - Next milestones: [v0.0.9](https://github.com/joinmarket-webui/joinmarket-webui/milestone/9), [v0.0.10](https://github.com/joinmarket-webui/joinmarket-webui/milestone/10)
-- Gigi: [Documentation](https://github.com/joinmarket-webui/joinmarket-webui/issues/336)
+- Translations: when?
+- Gigi: [Documentation](https://github.com/joinmarket-webui/joinmarket-webui/issues/336) (& call for help!)
 
 
 ## Additional Material
