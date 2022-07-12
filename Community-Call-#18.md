@@ -15,7 +15,7 @@ Resources for the community call @ 742,721.
 
 ## Additional Material
 
-- TBD
+- [PR #361](https://github.com/joinmarket-webui/joinmarket-webui/pull/361)
 
 
 ## Chat Log
