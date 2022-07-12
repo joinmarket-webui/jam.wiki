@@ -1,7 +1,7 @@
 Resources for the community call on July 12th @ 17:00 CET.
 
 - 📹 Recordings: TBD
-- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/): TBD
+- 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.tiumvddw7cxn)
 
 ## Rough Agenda
 
