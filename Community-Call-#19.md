@@ -1,6 +1,6 @@
 Resources for the community call on [744,716](https://mempool.space/block/00000000000000000006778a7fb1adf22b4fe6ae58401ae1e61baa4394397ae0).
 
-- 📹 Recordings: TBD
+- 📹 Recordings: [YouTube](https://youtu.be/pAj8FRu0nPE)
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.tiumvddw7cxn)
 
 ## Rough Agenda
