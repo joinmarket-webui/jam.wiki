@@ -1,6 +1,6 @@
-Resources for the community call on Tuesday, July 26, 17:00 CET
+Resources for the community call at 746,639
 
-- 📹 Recordings: TBD
+- 📹 Recordings: [YouTube](https://youtu.be/-BUaOOwH-SE), BitcoinTV
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.tiumvddw7cxn): TBD
 
 ## Rough Agenda
