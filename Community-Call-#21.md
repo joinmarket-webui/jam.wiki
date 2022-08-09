@@ -5,7 +5,7 @@ Resources for the community call on Tue 8. Aug 17:00 CET.
 
 ## Rough Agenda
 
-- JoinMarket API Changes
+- JoinMarket Update & API Changes
 - Next milestone: [v0.0.1](https://github.com/joinmarket-webui/joinmarket-webui/milestone/11) - what is essential, what is bonus?
 - Integration testing: Umbrel, [Raspiblitz](https://github.com/rootzoll/raspiblitz/issues/2891), Citadel, Manual
 
