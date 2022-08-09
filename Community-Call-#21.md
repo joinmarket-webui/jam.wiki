@@ -12,6 +12,7 @@ Resources for the community call on Tue 8. Aug 17:00 CET.
 
 ## Additional Material
 
+- [jamapp.org](http://jamapp.org)
 - [jamdocs.org](http://jamdocs.org)
 - [Matrix Room: #jam](https://matrix.to/#/%23jam:matrix.dergigi.com)
 
