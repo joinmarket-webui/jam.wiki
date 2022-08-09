@@ -20,5 +20,75 @@ Resources for the community call on Tue 8. Aug 17:00 CET.
 ## Chat Log
 
 ```
-TBD
+C
+C says:Cody lol 
+17:00
+Fellow Jitster
+Fellow Jitster says:Alright, not Christoph! I was correct! 😄 
+17:00
+Giacomo
+Giacomo says:So you did't hear me right? 
+17:01
+Max
+Max says:No 
+17:01
+Fellow Jitster
+Fellow Jitster says:We can't hear you Giacomo 
+17:02
+Giacomo
+Giacomo says:👍 
+17:14
+Fellow Jitster
+Fellow Jitster says:👍 
+17:15
+Fellow Jitster
+Fellow Jitster says:
+https://user-images.githubusercontent.com/10026790/182816253-c654425e-2f31-426d-82c1-a78315d79ccf.png
+ 
+17:15
+openoms
+openoms says:rainbow colour? 
+openoms says:/jk 
+openoms says:liking the pic above 
+17:17
+edi
+edi says:api: 
+https://colornames.org/search/results/?type=exact&query=plum
+ 
+17:18
+Giacomo
+Giacomo says:👏 
+17:23
+edi
+edi says:totally 
+17:25
+Roman
+Roman says:❤️ 
+17:25
+me says:👏 
+17:25
+Roman
+Roman says:👏 
+17:25
+Giacomo
+Giacomo says:"big blockers" 😄 
+17:35
+openoms
+openoms says:👍 
+17:38
+tbk
+tbk says:👏 
+17:46
+Christoph
+Christoph says:👏👏👏 
+17:44
+edi
+edi says:👏 
+17:44
+openoms
+openoms says:👏 
+17:43
+Christoph
+Christoph says:👏 
+17:44
 ```
