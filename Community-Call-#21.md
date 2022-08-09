@@ -1,6 +1,6 @@
 Resources for the community call on [748,706](https://mempool.space/block/000000000000000000040f366098953ce30482a9cf345e9613aab59d9c9936d4).
 
-- 📹 Recordings: [YouTube](https://youtu.be/xURcVfn5m-8), BitcoinTV
+- 📹 Recordings: [YouTube](https://youtu.be/xURcVfn5m-8), [BitcoinTV](https://bitcointv.com/w/tcebpxai765AnALer87fsU)
 - 📝 [Call Notes](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#)
 
 ## Rough Agenda
