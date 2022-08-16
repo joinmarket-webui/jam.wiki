@@ -14,7 +14,7 @@ Resources for the community call on [748,706](https://mempool.space/block/000000
 
 - [jamapp.org](http://jamapp.org)
 - [jamdocs.org](http://jamdocs.org)
-- [Matrix Room: #jam](https://matrix.to/#/%23jam:matrix.dergigi.com)
+- [Matrix Room: #jam](https://matrix.to/#/%23jam:bitcoin.kyoto)
 
 
 ## Chat Log
