@@ -18,7 +18,7 @@ Resources for the community call at [746,639](https://www.blockstream.info/block
 ## Additional Material
 
 - [jamdocs.org](http://jamdocs.org)
-- [Matrix Room: #jam](https://matrix.to/#/%23jam:matrix.dergigi.com)
+- [Matrix Room: #jam](https://matrix.to/#/%23jam:bitcoin.kyoto)
 
 
 ## Chat Log
@@ -86,7 +86,7 @@ tbk says:👍
 17:47
 Daniel
 Daniel says:Matrix: 
-https://matrix.to/#/%23jam:matrix.dergigi.com
+https://matrix.to/#/%23jam:bitcoin.kyoto
  
 17:45
 me says:
