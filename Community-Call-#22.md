@@ -10,7 +10,7 @@ Resources for the community call on TBD
 - Next milestone: [v0.1](https://github.com/joinmarket-webui/jam/milestone/7) - anything that is purely a bonus feature?
 - TBK: Log Component (Demo)
 - TBK: Update from v0.0.9 to v0.0.10 failed ([postmortem](https://t.me/JoinMarketWebUI/4138))
-- Edi: [Detail view of UTXO](https://www.figma.com/proto/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5071%3A87607&scaling=min-zoom&page-id=2850%3A67638&starting-point-node-id=2850%3A67639&show-proto-sidebar=1) (table update, quick freeze/unfreeze)
+- Edi: [Issue 444](https://github.com/joinmarket-webui/jam/issues/444), [UTXO details](https://www.figma.com/proto/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5071%3A87607&scaling=min-zoom&page-id=2850%3A67638&starting-point-node-id=2850%3A67639&show-proto-sidebar=1) (table update, quick freeze/unfreeze)
 - CALL FOR HELP: Integration testing: Umbrel, [Raspiblitz](https://github.com/rootzoll/raspiblitz/issues/2891), Citadel, [Manual](https://jamdocs.org/software/installation/#manual-installation)
 
 
