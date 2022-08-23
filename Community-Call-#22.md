@@ -5,9 +5,11 @@ Resources for the community call on TBD
 
 ## Rough Agenda
 
-- JoinMarket Update & API Changes
-- Next milestone: [v0.1](https://github.com/joinmarket-webui/jam/milestone/7) - what is essential, what is bonus?
-- Integration testing: Umbrel, [Raspiblitz](https://github.com/rootzoll/raspiblitz/issues/2891), Citadel, Manual
+- Waiting on next JoinMarket Release 
+- Scheduler Changes: Change Jam flow & functionality?
+- Next milestone: [v0.1](https://github.com/joinmarket-webui/jam/milestone/7) - anything that is purely a bonus feature?
+- TBK: Log Component (Demo)
+- CALL FOR HELP: Integration testing: Umbrel, [Raspiblitz](https://github.com/rootzoll/raspiblitz/issues/2891), Citadel, [Manual](https://jamdocs.org/software/installation/#manual-installation)
 
 
 ## Additional Material
