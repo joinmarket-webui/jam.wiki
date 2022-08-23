@@ -9,8 +9,8 @@ Resources for the community call on TBD
 - Scheduler Changes: Change Jam flow & functionality?
 - Next milestone: [v0.1](https://github.com/joinmarket-webui/jam/milestone/7) - anything that is purely a bonus feature?
 - TBK: Log Component (Demo)
-- TBK: Update from v0.0.9 to v0.0.10 failed
-- Edi: Detail view of UTXO
+- TBK: Update from v0.0.9 to v0.0.10 failed ([postmortem](https://t.me/JoinMarketWebUI/4138))
+- Edi: Detail view of UTXO (table update, quick freeze/unfreeze)
 - CALL FOR HELP: Integration testing: Umbrel, [Raspiblitz](https://github.com/rootzoll/raspiblitz/issues/2891), Citadel, [Manual](https://jamdocs.org/software/installation/#manual-installation)
 
 
