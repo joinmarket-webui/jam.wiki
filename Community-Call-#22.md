@@ -16,6 +16,10 @@ Resources for the community call on TBD
 ### Notes
 
 - Wording: "Making jam, earning sats (potentially)..."
+- Scheduler: Remove "Keep in Jam"
+- Fidelity Bonds: Do collaborative TX before FB
+- Cheatsheet: we'll have to change the order
+- Fees: we need to be transparent, user should know how much fees he will pay before he pays them
 
 ## Additional Material
 
@@ -27,5 +31,54 @@ Resources for the community call on TBD
 ## Chat Log
 
 ```
-TBD
+edi
+edi says:👍 
+edi says:👏 
+17:28
+me says:👏 
+17:28
+edi
+edi says:👏 
+17:30
+Christoph
+Christoph says:👏 
+17:36
+tbk
+tbk says:Nice, Edit! Yes, I always wanted the FB setup to be on a distinct page. 
+tbk says:*Edit 
+tbk says:*edi ^^ damnit. 
+17:49
+edi
+edi says:😄 
+edi says:no, don't shuffle the header 😄 
+edi says:send is like "send out", lets try to keep it that way 
+17:51
+tbk
+tbk says:hmm.. but now "Jam" is like "send-out" and "send" can "keep funds in Jam"... 
+17:52
+edi
+edi says:hm, ok, you are kinda right, I need to sleep on it 
+edi says:thanks 
+17:52
+tbk
+tbk says:👍 
+17:53
+Christoph
+Christoph says:👍 
+17:58
+tbk
+tbk says:👍 
+18:00
+Christoph
+Christoph says:👏👏👏👏👏👏 
+17:59
+tbk
+tbk says:👏 
+18:01
+edi
+edi says:👏 
+17:59
+tbk
+tbk says:👏👏👏👏👏 
+18:01
 ```
