@@ -19,7 +19,9 @@ Resources for the community call on TBD
 - Scheduler: Remove "Keep in Jam"
 - Fidelity Bonds: Do collaborative TX before FB
 - Cheatsheet: we'll have to change the order
+- Someone made a [YouTube tutorial of Jam v0.0.8](https://youtu.be/iWFBHgEiBIY)
 - Fees: we need to be transparent, user should know how much fees he will pay before he pays them
+ 
 
 ## Additional Material
 
