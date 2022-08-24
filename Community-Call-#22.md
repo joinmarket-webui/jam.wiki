@@ -6,7 +6,7 @@ Resources for the community call on [750,756](https://www.blockstream.info/block
 ## Rough Agenda
 
 - Waiting on next JoinMarket Release 
-- Scheduler Changes: Change Jam flow & functionality?
+- Scheduler Changes: Change Jam flow & functionality? (see [JM-CS #1324](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1324))
 - Next milestone: [v0.1](https://github.com/joinmarket-webui/jam/milestone/7) - anything that is purely a bonus feature?
 - TBK: Log Component (Demo)
 - TBK: Update from v0.0.9 to v0.0.10 failed ([postmortem](https://t.me/JoinMarketWebUI/4138))
