@@ -20,6 +20,7 @@ Resources for the community call on [750,756](https://www.blockstream.info/block
 ### Notes
 
 - Wording: "Making jam, earning sats (potentially)..."
+- Settings: Re-structure into [Display / Wallet / Documentation / Development / Community]
 - Scheduler: Remove "Keep in Jam", [#481](https://github.com/joinmarket-webui/jam/issues/481)
 - Fidelity Bonds: Do collaborative TX before FB, [#483](https://github.com/joinmarket-webui/jam/issues/483)
 - Cheatsheet: we'll have to change the order, [#482](https://github.com/joinmarket-webui/jam/issues/482)
