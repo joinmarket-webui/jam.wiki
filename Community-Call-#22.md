@@ -6,7 +6,11 @@ Resources for the community call on [750,756](https://www.blockstream.info/block
 ## Rough Agenda
 
 - Waiting on next JoinMarket Release 
-- Scheduler Changes: Change Jam flow & functionality? (see [JM-CS #1324](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1324))
+- Scheduler Changes: Change Jam flow & functionality?
+- See [JM-CS #1324](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1324), [quote](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1324#issuecomment-1195973417):
+
+> We should therefore (as part of a complete overhaul of the documentation) explain that a tumble **always moves out all the coins that are currently in that JoinMarket wallet**.
+
 - Next milestone: [v0.1](https://github.com/joinmarket-webui/jam/milestone/7) - anything that is purely a bonus feature?
 - TBK: Log Component (Demo)
 - TBK: Update from v0.0.9 to v0.0.10 failed ([postmortem](https://t.me/JoinMarketWebUI/4138))
