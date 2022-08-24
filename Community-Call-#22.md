@@ -16,7 +16,7 @@ Resources for the community call on [750,756](https://www.blockstream.info/block
 ### Notes
 
 - Wording: "Making jam, earning sats (potentially)..."
-- Scheduler: Remove "Keep in Jam" https://github.com/joinmarket-webui/jam/issues/481
+- Scheduler: Remove "Keep in Jam", [#481](https://github.com/joinmarket-webui/jam/issues/481)
 - Fidelity Bonds: Do collaborative TX before FB
 - Cheatsheet: we'll have to change the order
 - Someone made a [YouTube tutorial of Jam v0.0.5](https://youtu.be/iWFBHgEiBIY)
