@@ -1,12 +1,12 @@
 Resources for the community call on Tuesday, 20. Sep @ 17:00 CET.
 
 - 📹 Recordings: TBD
-- 📝 [Call Notes TBD](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek/edit#heading=h.xaynjvo8uob0)
+- 📝 Call Notes: TBD
 
 ## Rough Agenda
 
-- Jam v0.1 release! 🎉
-- Feedback & Testing & Integrations
+- [Jam v0.1 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.0)
+- Feedback & testing & integrations
 - Next steps & priorities
 
 ### Notes
