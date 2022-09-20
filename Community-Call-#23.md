@@ -1,7 +1,7 @@
 Resources for the community call at [754,954](https://mempool.space/block/000000000000000000027ee73e0668b822f81462d7ebdbac87fea0c66ee668ad).
 
-- 📹 Recordings: TBD
-- 📝 Call Notes: TBD
+- 📹 Recordings: [YouTube](https://youtu.be/wqnv6vRK51A), [BitcoinTV](https://bitcointv.com/w/jXQQvf16eLnRwQhTQ9V8xt)
+- 📝 Call Notes: See below.
 
 ## Rough Agenda
 
@@ -25,6 +25,7 @@ Resources for the community call at [754,954](https://mempool.space/block/000000
 - Edi: [Cooking pot visuals?](https://github.com/joinmarket-webui/jam/issues/319) Other improvements and simplifications?
 - Gigi: Feel free to do it and work on what you want to work on, priority will depend on user feedback & dev/designer availability.
 - TBK: Most annoying thing is performance for me, I'll work on that the next weeks.
+- Gigi: Telegram vs Matrix? How to make people move to Matrix? 
 - Next steps: monitoring, bug tracking, bug fixing, refactoring, performance improvements
 
 ## Additional Material
