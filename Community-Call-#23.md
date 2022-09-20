@@ -11,7 +11,7 @@ Resources for the community call at [754,954](https://mempool.space/block/000000
 
 ### Notes
 
-- Jam v0.1 released! 🎉
+- [Jam v0.1](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.0) released! 🎉
 - Edi: [Fidelity Bond flow rework](https://github.com/joinmarket-webui/jam/issues/483) would be good!
 - Gigi: fee transparency has high priority I guess, users find it confusing already;
 - Gigi: [PayJoin](https://github.com/joinmarket-webui/jam/issues/406) would be great, but no API for it yet
