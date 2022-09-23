@@ -1,6 +1,6 @@
 This is a place to document the weekly community calls and link any resources related to those calls (notes, recordings, schedules, etc.).
 
-Community calls are **every two weeks** on **Tuesday, 17:00 CET**.
+Community calls are **every four weeks** on **Tuesday, 17:00 CET**.
 
 See the individual pages for details:
 
