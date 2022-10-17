@@ -1,4 +1,4 @@
-Resources for the community call at CET 17:00 @ 2022-10-18.
+Resources for the community call at [CET 17:00 @ 2022-10-18](https://everytimezone.com/s/c88b1c69).
 
 - 📹 Recordings: TBD
 - 📝 Call Notes: See below.
