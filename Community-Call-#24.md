@@ -1,4 +1,4 @@
-Resources for the community call at [CET 17:00 @ 2022-10-18](https://everytimezone.com/s/c88b1c69).
+Resources for the community call at 759,228.
 
 - 📹 Recordings: TBD
 - 📝 Call Notes: See below.
@@ -6,12 +6,18 @@ Resources for the community call at [CET 17:00 @ 2022-10-18](https://everytimezo
 ## Rough Agenda
 
 - [Jam v0.1.1 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.1)
-- TBD
+- User feedback
+- Raspiblitz status?
+- Fidelity Bond improvements
 
 ### Notes
 
 - [Jam v0.1.1](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.1) released! 🎉
-- TBD
+- User reports: Backend fails to start sometimes or is slow to start
+- Jam v0.1 and up seems to work fine on Umbrel
+- Raspiblitz: [PR 3321](https://github.com/rootzoll/raspiblitz/pull/3321) still open; feedback & testing appreciated! Will be merged before 1.8.1 release, probably. Until then PR will remain open.
+- Edi: Fidelity Bond UX improvements, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5267%3A68077)
+- Edi: Send page, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4433%3A81973)
 
 ## Additional Material
 
