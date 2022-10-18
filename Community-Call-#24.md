@@ -17,6 +17,7 @@ Resources for the community call at 759,228.
 - Raspiblitz: [PR 3321](https://github.com/rootzoll/raspiblitz/pull/3321) still open; feedback & testing appreciated! Will be merged before 1.8.1 release, probably. Until then PR will remain open.
 - Edi: Fidelity Bond UX improvements, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5267%3A68077)
 - Edi: Send page, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4433%3A81973)
+- Edi: Rename 'Sweep' to 'Jam' again? 😅 See [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4409%3A83987)
 
 ## Additional Material
 
