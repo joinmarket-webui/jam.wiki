@@ -29,5 +29,27 @@ Resources for the community call at 759,228.
 ## Chat Log
 
 ```
-TBD
+edi
+edi says:👏 
+17:06
+tbk
+tbk says:👏👏👏👏 
+17:09
+edi
+edi says:have stuff in the pipeline 😄 rather not that short 
+17:07
+me says:👏 
+17:50
+edi
+edi says:👏 
+17:52
+tbk
+tbk says:
+https://bitcoinbounties.org/
+ 
+tbk says:👏 
+18:00
+openoms
+openoms says:👍 
+17:58
 ```
