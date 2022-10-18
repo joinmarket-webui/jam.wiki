@@ -13,7 +13,7 @@ Resources for the community call at [759,228](https://mempool.space/block/000000
 ### Notes
 
 - User reports: Backend fails to start sometimes or is slow to start
-- Jam v0.1 and up seems to work fine on Umbrel
+- Jam v0.1.x seems to work fine on Umbrel
 - Raspiblitz: [PR 3321](https://github.com/rootzoll/raspiblitz/pull/3321) still open; feedback & testing appreciated! Will be merged before 1.8.1 release, probably. Until then PR will remain open.
 - Edi: Fidelity Bond UX improvements, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5267%3A68077)
 - Edi: Send page, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4433%3A81973)
