@@ -18,6 +18,9 @@ Resources for the community call at [759,228](https://mempool.space/block/000000
 - Edi: Fidelity Bond UX improvements, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5267%3A68077)
 - Edi: Send page, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4433%3A81973)
 - Edi: Rename 'Sweep' to 'Jam' again? 😅 See [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4409%3A83987)
+- Gigi: Would be great to get more developers involved
+- TBK: I will focus on maintainance and bugfixes, but will leave the [good first issues](https://github.com/joinmarket-webui/jam/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) open for others
+- Edi: Use [the bounty](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978) (or part of it) as a carrot? Gigi: good point; we should discuss and agree on what to do with the bounty anyway. Pay it forward?
 
 ## Additional Material
 
