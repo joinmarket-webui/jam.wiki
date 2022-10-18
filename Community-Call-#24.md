@@ -8,7 +8,7 @@ Resources for the community call at [759,228](https://mempool.space/block/000000
 - [Jam v0.1.1 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.1)
 - User feedback
 - Raspiblitz status?
-- Fidelity Bond improvements
+- [Fidelity Bond](https://github.com/joinmarket-webui/jam/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fidelity+Bonds%22) improvements (#
 
 ### Notes
 
@@ -16,6 +16,8 @@ Resources for the community call at [759,228](https://mempool.space/block/000000
 - Jam v0.1.x seems to work fine on Umbrel
 - Raspiblitz: [PR 3321](https://github.com/rootzoll/raspiblitz/pull/3321) still open; feedback & testing appreciated! Will be merged before 1.8.1 release, probably. Until then PR will remain open.
 - Edi: Fidelity Bond UX improvements, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5267%3A68077)
+- Openoms: Size is more important for FBs, duration is not as important (quadratic vs linear)
+- Gigi: See the [JoinMarket docs](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/fidelity-bonds.md#what-amount-of-bitcoins-to-lock-up-and-for-how-long) for how Fidelity Bonds are calculated.
 - Edi: Send page, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4433%3A81973)
 - Edi: Rename 'Sweep' to 'Jam' again? 😅 See [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=4409%3A83987)
 - Gigi: Would be great to get more developers involved
