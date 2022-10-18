@@ -8,7 +8,7 @@ Resources for the community call at [759,228](https://mempool.space/block/000000
 - [Jam v0.1.1 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.1)
 - User feedback
 - Raspiblitz status?
-- [Fidelity Bond](https://github.com/joinmarket-webui/jam/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fidelity+Bonds%22) improvements (#
+- [Fidelity Bond](https://github.com/joinmarket-webui/jam/issues?q=is%3Aissue+is%3Aopen+label%3A%22Fidelity+Bonds%22) improvements ([#372](https://github.com/joinmarket-webui/jam/issues/372), [#483](https://github.com/joinmarket-webui/jam/issues/483))
 
 ### Notes
 
