@@ -12,7 +12,6 @@ Resources for the community call at 759,228.
 
 ### Notes
 
-- [Jam v0.1.1](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.1) released! 🎉
 - User reports: Backend fails to start sometimes or is slow to start
 - Jam v0.1 and up seems to work fine on Umbrel
 - Raspiblitz: [PR 3321](https://github.com/rootzoll/raspiblitz/pull/3321) still open; feedback & testing appreciated! Will be merged before 1.8.1 release, probably. Until then PR will remain open.
