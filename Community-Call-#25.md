@@ -5,7 +5,6 @@ Resources for the community call on [Tuesday, 15. Nov 17:00 CET](https://everyti
 
 ## Rough Agenda
 
-- [Jam v0.1.2 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.2)
 - [Jam v0.1.3 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.3)
 - Refactoring & performance improvements
 
