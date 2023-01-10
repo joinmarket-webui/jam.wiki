@@ -3,7 +3,6 @@
 - [Figma](Figma)
 - [GitHub](https://github.com/joinmarket-webui/joinmarket-webui)
 - [Community Calls](community-calls)
-    - [Community Call #20](community-call-%2320)
     - [Community Call #21](community-call-%2321)
     - [Community Call #22](community-call-%2322)
     - [Community Call #23](community-call-%2323)
