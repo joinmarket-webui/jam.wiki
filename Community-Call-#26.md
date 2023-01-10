@@ -26,6 +26,7 @@ Resources for the community call on Tuesday, Jan 10 @ [771306](https://mempool.s
 - Blocked by API: tx history, import seeds
 - [JoinMarket](https://github.com/joinmarket-webui/jam/tags) release timeline: any day now! 😅
 - Open PRs: [591](https://github.com/joinmarket-webui/jam/pull/591), [584](https://github.com/joinmarket-webui/jam/pull/584), [586](https://github.com/joinmarket-webui/jam/pull/586)
+- Demo by TBK: [quick freeze/unfreeze](https://github.com/joinmarket-webui/jam/pull/591)
 
 ## Additional Material
 
