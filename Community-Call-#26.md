@@ -15,8 +15,10 @@ Resources for the community call on Tuesday, Jan 10 @ [17:00 CET](https://everyt
 ### Notes
 
 - [Jam v0.1.4 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.4)
-- Biggest things: spend fidelity bond (https://github.com/joinmarket-webui/jam/issues/556), settings subsections (https://github.com/joinmarket-webui/jam/issues/573), performance improvements (https://github.com/joinmarket-webui/jam/pull/566)
-
+- Biggest things: spend fidelity bond ([#556](https://github.com/joinmarket-webui/jam/issues/556)), settings subsections ([#573](https://github.com/joinmarket-webui/jam/issues/573)), performance improvements ([#566](https://github.com/joinmarket-webui/jam/pull/566))
+- **User feedback:** Fidelity Bonds: what are they? 
+- Some users locked all their funds in a FB
+- Users don't understand that FB
 
 ## Additional Material
 
