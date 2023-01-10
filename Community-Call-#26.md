@@ -7,7 +7,7 @@ Resources for the community call on Tuesday, Jan 10 @ [17:00 CET](https://everyt
 
 - [Jam v0.1.4 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.4)
 - [Open PRs](https://github.com/joinmarket-webui/jam/pulls)
-- Milestones & next steps
+- [Milestones](https://github.com/joinmarket-webui/jam/milestones) & next steps
 - New integrations (Start9, RaspiBolt, MyNode)
 - FAQ Updates
 - Priorities
