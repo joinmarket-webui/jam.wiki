@@ -8,7 +8,7 @@ Resources for the community call on Tuesday, Jan 10 @ [771306](https://mempool.s
 - [Jam v0.1.4 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.4)
 - [Open PRs](https://github.com/joinmarket-webui/jam/pulls)
 - [Milestones](https://github.com/joinmarket-webui/jam/milestones) & next steps
-- New integrations ([Start9](https://twitter.com/start9labs/status/1606290606308970499?s=20), RaspiBolt, [MyNode](https://twitter.com/mynodebtc/status/1587821848141651974?s=20))
+- New integrations ([Start9](https://twitter.com/start9labs/status/1606290606308970499?s=20), [RaspiBolt](https://github.com/raspibolt/raspibolt/blob/master/guide/bonus/bitcoin/Jam.md), [MyNode](https://twitter.com/mynodebtc/status/1587821848141651974?s=20))
 - [FAQ](https://jamdocs.org/FAQ/) Updates
 - Priorities
 
