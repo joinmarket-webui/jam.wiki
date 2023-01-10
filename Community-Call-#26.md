@@ -61,4 +61,33 @@ Max
 Max says: Can you send a custom amount into the fidelity bond address? 
 17:23
 Gigi says: As it is now, you can only select which UTXO to use. 
+
+satoshi
+satoshi says:😀 
+17:28
+Tobo
+Tobo says:Would it be possible to do a final check on the used address for the sweep before actually proposing a CJ and broadcasting it? 
+
+For example:
+Is this address already used? 
+If yes, pause sweep, prompt user for new address and  then continue. 
+Tobo says:Had a stupid edgecase where I was mixing on Sparrow and scheduled a sweep on jam and got an address reuse. Both mixes where to the same coldstorage account. 
+Tobo says:*were 
+17:34
+Gigi says:👏 
+17:39
+Oink
+Oink says:Oi*nk 
+17:40
+Gigi says:😀 
+17:40
+tbk
+tbk says:👍 
+17:40
+C
+C says:Ive used it but had to restart ny node from scratch and havent reuploaded the wallet i was using prior 
+17:40
+Gigi says:👏 
+Gigi says:👍 
+17:42
 ```
