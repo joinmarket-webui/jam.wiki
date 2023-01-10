@@ -14,7 +14,9 @@ Resources for the community call on Tuesday, Jan 10 @ [17:00 CET](https://everyt
 
 ### Notes
 
-- TBD
+- [Jam v0.1.4 release! 🎉](https://github.com/joinmarket-webui/jam/releases/tag/v0.1.4)
+- Biggest things: spend fidelity bond (https://github.com/joinmarket-webui/jam/issues/556), settings subsections (https://github.com/joinmarket-webui/jam/issues/573), performance improvements (https://github.com/joinmarket-webui/jam/pull/566)
+
 
 ## Additional Material
 
