@@ -92,4 +92,22 @@ C says:Ive used it but had to restart ny node from scratch and havent reuploaded
 Gigi says:👏 
 Gigi says:👍 
 17:42
+openoms
+openoms says:need to go now. Great work team! 
+17:54
+Gigi says: 
+Age might be important, but confs are not 
+Gigi says:
+Sort by "date" or "age" basically, but Edi is right that confs are quickly irrelevant 
+18:04
+edi
+edi says:👏 
+18:08
+tbk
+tbk says:👏👏👏👏👏 
+tbk says:👏 
+18:11
+edi
+edi says:👏 
+18:08
 ```
