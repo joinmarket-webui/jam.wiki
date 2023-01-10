@@ -25,6 +25,7 @@ Resources for the community call on Tuesday, Jan 10 @ [771306](https://mempool.s
 - Next version(s): Better coin control (quick freeze/unfreeze), "cooking pot" visuals, success screen for Earn,
 - Blocked by API: tx history, import seeds
 - [JoinMarket](https://github.com/joinmarket-webui/jam/tags) release timeline: any day now! 😅
+- Open PRs: [591](https://github.com/joinmarket-webui/jam/pull/591), [584](https://github.com/joinmarket-webui/jam/pull/584), [586](https://github.com/joinmarket-webui/jam/pull/586)
 
 ## Additional Material
 
