@@ -54,7 +54,7 @@ Gigi says:> I think it will be important to inform the user that UTXOs locked in
 🎯💯 
 17:23
 Max
-Max says:Can you send a custom amount into the fidelity bond address? 
+Max says: Can you send a custom amount into the fidelity bond address? 
 17:23
-Gigi says:As it is now, you can only select which UTXO to use. 
+Gigi says: As it is now, you can only select which UTXO to use. 
 ```
