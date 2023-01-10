@@ -32,5 +32,11 @@ Resources for the community call on Tuesday, Jan 10 @ [17:00 CET](https://everyt
 ## Chat Log
 
 ```
-TBD
+Gigi says:
+https://psyarxiv.com/2uxwk/
+ 
+17:04
+edi
+edi says:👏 
+17:04
 ```
