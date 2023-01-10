@@ -21,9 +21,10 @@ Resources for the community call on Tuesday, Jan 10 @ [17:00 CET](https://everyt
 - Users don't understand that a FB funds won't participate in collaborative transactions
 - Edi: See [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=2850%3A67638) designs. Problem: people are locking up everything because they have 1 big UTXO in the beginning.
 - Will we implement Edi's FB redesign? Answer: dev resources are scarce currently; if someone is motivated, yes. So: any volunteers? 😅
-- Feature requests: transaction history (waiting on API changes), send to multiple, 
+- Feature requests: transaction history (waiting on API changes), send to multiple, import seeds
 - Next version(s): Better coin control (quick freeze/unfreeze), "cooking pot" visuals, success screen for Earn,
 - Blocked by API: tx history, import seeds
+- [JoinMarket](https://github.com/joinmarket-webui/jam/tags) release timeline: any day now! 😅
 
 ## Additional Material
 
