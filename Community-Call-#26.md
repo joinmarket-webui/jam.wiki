@@ -39,4 +39,22 @@ https://psyarxiv.com/2uxwk/
 edi
 edi says:👏 
 17:04
+
+satoshi
+satoshi says:I think it will be important to inform the user that UTXOs locked in a FB will *not* be available in the "Earn" feature. A lot of people in the Telegram group ask why they can't earn from funds locked in a FB 
+17:23
+tbk
+tbk says:👍 
+17:23
+satoshi
+satoshi says:Nice design tho! 
+17:23
+Gigi says:> I think it will be important to inform the user that UTXOs locked in a FB will *not* be available in the "Earn" feature.
+
+🎯💯 
+17:23
+Max
+Max says:Can you send a custom amount into the fidelity bond address? 
+17:23
+Gigi says:As it is now, you can only select which UTXO to use. 
 ```
