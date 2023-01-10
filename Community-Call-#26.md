@@ -18,7 +18,9 @@ Resources for the community call on Tuesday, Jan 10 @ [17:00 CET](https://everyt
 - Biggest things: spend fidelity bond ([#556](https://github.com/joinmarket-webui/jam/issues/556)), settings subsections ([#573](https://github.com/joinmarket-webui/jam/issues/573)), performance improvements ([#566](https://github.com/joinmarket-webui/jam/pull/566))
 - **User feedback:** Fidelity Bonds: what are they? 
 - Some users locked all their funds in a FB
-- Users don't understand that FB
+- Users don't understand that a FB funds won't participate in collaborative transactions
+- Edi: See [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=2850%3A67638) designs. Problem: people are locking up everything because they have 1 big UTXO in the beginning.
+- Will we implement Edi's FB redesign?
 
 ## Additional Material
 
