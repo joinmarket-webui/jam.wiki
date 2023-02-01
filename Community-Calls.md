@@ -30,6 +30,7 @@ See the individual pages for details:
   - [Community Call #24](community-call-%2324)
   - [Community Call #25](community-call-%2325)
   - [Community Call #26](community-call-%2326)
+  - [Community Call #27](community-call-%2327)
 
 For the archives: [Old Google Doc](https://docs.google.com/document/d/1pT_rxC__-UK58x42AFGDD1bQzs_r7Oei7LH0qA3T9ek)
 
