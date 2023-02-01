@@ -9,3 +9,4 @@
     - [Community Call #24](community-call-%2324)
     - [Community Call #25](community-call-%2325)
     - [Community Call #26](community-call-%2326)
+    - [Community Call #27](community-call-%2327)
