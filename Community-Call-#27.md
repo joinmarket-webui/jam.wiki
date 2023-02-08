@@ -1,6 +1,6 @@
 Resources for the community call at [775,450](https://www.blockstream.info/block-height/775450).
 
-- 📹 Recordings: BitcoinTV, [YouTube](https://youtu.be/LJvTY5BFBeY)
+- 📹 Recordings: [BitcoinTV](https://bitcointv.com/w/v8PTUPj2D8HuZ3USRHPc7p), [YouTube](https://youtu.be/LJvTY5BFBeY)
 - 📝 Call Notes: See below.
 
 ## Rough Agenda
