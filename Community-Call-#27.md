@@ -18,7 +18,8 @@ Resources for the community call at [775,450](https://www.blockstream.info/block
 - [Joininbox](https://github.com/openoms/joininbox) update to be released soon, and will include option to install Jam! ✨
 - The **terrible state of the Tor network**
 - Directory nodes rekt; timeouts added as a quick fix
-
+- Use [nostr](https://nostr-resources.com/) for coordination in the future?
+- In the meanwhile, if someone wants to run additional directory nodes: please do!
 
 
 ## Additional Material
