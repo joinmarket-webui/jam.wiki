@@ -2,7 +2,7 @@ Some early design iterations.
 
 ### Concept & Design
 
-* [Christoph’s Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=2850%3A67638)
+* [Main Figma File](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=2850%3A67638) - most work done by Christoph and Edi
 
 ### Early Iterations & Experiments
 
