@@ -1,16 +1,25 @@
-Resources for the community call on [Feb 7th @ 17:00 CET](https://everytimezone.com/s/954268bc).
+Resources for the community call at [775,450](https://www.blockstream.info/block-height/775450).
 
-- ☎️ Jitsi Room: https://meet.jit.si/JamJamJam27RegulatoryBordersAssertUnderground
-- 📹 Recordings: TBD
+- 📹 Recordings: BitcoinTV, [YouTube](https://youtu.be/LJvTY5BFBeY)
 - 📝 Call Notes: See below.
 
 ## Rough Agenda
 
-- TBD
+- Changes in [JoinMarket v0.9.9](https://github.com/JoinMarket-Org/joinmarket-clientserver/releases/tag/v0.9.9)
+- [Jam v0.1.5](https://github.com/joinmarket-webui/jam/milestone/11) - what needs to be done?
 
 ### Notes
 
-- TBD
+- [JoinMarket v0.9.9](https://github.com/JoinMarket-Org/joinmarket-clientserver/releases/tag/v0.9.9) released!
+- [Jam v0.1.5](https://github.com/joinmarket-webui/jam/milestone/11) will include it & should be released soon
+- Bugfix [#603](https://github.com/joinmarket-webui/jam/pull/603): relative fee limit can now be 0.0001%
+- Bugfix [#604](https://github.com/joinmarket-webui/jam/pull/604): min fee can now be 1sat/vbyte
+- Openoms: JoinMarket [QT GUI](https://github.com/JoinMarket-Org/joinmarket-clientserver/blob/master/docs/JOINMARKET-QT-GUIDE.md#tumbler) doesn't work anymore
+- [Joininbox](https://github.com/openoms/joininbox) update to be released soon, and will include option to install Jam! ✨
+- The **terrible state of the Tor network**
+- Directory nodes rekt; timeouts added as a quick fix
+
+
 
 ## Additional Material
 
