@@ -20,7 +20,17 @@ Resources for the community call at [775,450](https://www.blockstream.info/block
 - Directory nodes rekt; timeouts added as a quick fix
 - Use [nostr](https://nostr-resources.com/) for coordination in the future?
 - In the meanwhile, if someone wants to run additional directory nodes: please do!
+- **Fidelity Bonds:** many users lock up all their funds in a bond & are stuck after
+- Edi: I re-designed the Fidelity Bond flow, see [Figma](https://www.figma.com/file/kfejZJFlwBywvLEnPEmJo1/JoinMarket-UI?node-id=5267%3A68077&t=IOU5TFVC1YgopEm0-4)
+- Edi: Should we implement the new flow, or show warnings in the old flow?
+- TBK: We don't have too many developers as of now, so a "quick win" implementation is probably the way to go.
+- Next steps: test & review open PRs & release [Jam v0.1.5](https://github.com/joinmarket-webui/jam/milestone/11)! :shipit: 
 
+## To all the new devs, and those that want to be devs!
+
+- Don't be afraid to [reach out](https://jamdocs.org/contribute/#say-hello)!
+- Read: [How to contribute](https://jamdocs.org/contribute/)
+- Browse: [Good first issues](https://github.com/joinmarket-webui/jam/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
 ## Additional Material
 
@@ -28,9 +38,3 @@ Resources for the community call at [775,450](https://www.blockstream.info/block
 - [jamdocs.org](http://jamdocs.org)
 - [Matrix Room: #jam](https://matrix.to/#/%23jam:bitcoin.kyoto)
 
-
-## Chat Log
-
-```
-
-```
