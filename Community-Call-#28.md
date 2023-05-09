@@ -1,4 +1,5 @@
 Community call #28 took place at [788,758](https://www.blockstream.info/block-height/788758).
+Instead of recordings, from now on only the most important discussed points will be published in text form.
 
 ## Rough Agenda
 
