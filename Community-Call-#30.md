@@ -5,6 +5,7 @@ Instead of recording the session, only the most important discussed points will 
   - Most notably [Wallet Import Feature](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1461)
 - Changes in upcoming [JoinMarket v0.9.11](https://github.com/JoinMarket-Org/joinmarket-clientserver/compare/v0.9.10...HEAD)
   - e.g. new [JWT auth mechanism](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1480) (access/refresh token)
+- Update on the UI/UX research project (https://bitcoinresearch.xyz/)
 - Recent Tor issues and problems with directory nodes
 - New milestones organization and planning
   - Next up v0.2.0 (and use patch version for signaling bugfix releases)
