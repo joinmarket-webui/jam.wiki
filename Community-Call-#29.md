@@ -10,7 +10,7 @@ Instead of recording the session, only the most important discussed points will 
 
 ## Notes
 - Demo of Wallet Import
-  - Better wording for `gaplimit`, e.g. "Address
+  - Better wording for `gaplimit`, e.g. "Address Import Limit"
   - Decision to only support native segwit wallets (till users demand old formats)
 - UI/UX research project
   - https://bitcoinresearch.xyz/
