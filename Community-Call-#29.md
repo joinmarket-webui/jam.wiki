@@ -1,18 +1,22 @@
+Community call #29 took place at [803,309](https://www.blockstream.info/block-height/803309).
 Instead of recording the session, only the most important discussed points will be published in text form.
 
 ## Rough Agenda
-- Release of [Jam v0.1.6](https://github.com/joinmarket-webui/jam/milestone/16)
-  - Most notably [Wallet Import Feature](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1461)
-- Changes in upcoming [JoinMarket v0.9.11](https://github.com/JoinMarket-Org/joinmarket-clientserver/compare/v0.9.10...HEAD)
-  - e.g. new [JWT auth mechanism](https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1480) (access/refresh token)
-- Recent Tor issues and problems with directory nodes
-- New milestones organization and planning
-  - Next up v0.2.0 (and use patch version for signaling bugfix releases)
-- [HRF bounty](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978#issuecomment-919254929) donated to [opensats](https://opensats.org/)
-- [Insert new items here]
+
+- Demo of "Wallet Import Feature" (https://github.com/JoinMarket-Org/joinmarket-clientserver/pull/1461)
+- [Jam v0.1.6](https://github.com/joinmarket-webui/jam/milestone/16) - what needs to be done?
+- Jam is looking for developers, reviewers and people testing the software
+- Info about an upcoming UI/UX research project from the Bitcoin Design community 
 
 ## Notes
-TBA
+- Demo of Wallet Import
+  - Better wording for `gaplimit`, e.g. "Address
+  - Decision to only support native segwit wallets (till users demand old formats)
+- UI/UX research project
+  - https://bitcoinresearch.xyz/
+  - Detailed plan for interviews with 5 to 10 users/personas
+  - How to make the software available during the interviews?
+    - Regtest environment exposed via tunnels (e.g. via https://github.com/ntnj/tunwg)
 
 ## To all the new devs, and those that want to be devs!
 
