@@ -9,7 +9,7 @@ Instead of recording the session, only the most important discussed points will 
 - Recent Tor issues and problems with directory nodes
 - New milestones organization and planning
   - Next up v0.2.0 (and use patch version for signaling bugfix releases)
-- [HRF bounty](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978#issuecomment-919254929) donated to [opensats](https://opensats.org/)
+- [HRF bounty](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978#issuecomment-919254929) donated to [opensats](https://opensats.org/) » [Post](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978#issuecomment-1735937470)
 - [Insert new items here]
 
 ## Notes
