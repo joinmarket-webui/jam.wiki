@@ -12,9 +12,6 @@ Instead of recording the session, only the most important discussed points will 
 - [HRF bounty](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978#issuecomment-919254929) donated to [opensats](https://opensats.org/) » [Post](https://github.com/JoinMarket-Org/joinmarket-clientserver/issues/978#issuecomment-1735937470)
 - [Insert new items here]
 
-## Notes
-TBA
-
 ## To all the new devs, and those that want to be devs!
 
 - Don't be afraid to [reach out](https://jamdocs.org/contribute/#say-hello)!
