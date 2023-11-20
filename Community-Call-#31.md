@@ -2,6 +2,7 @@ Instead of recording the session, only the most important discussed points will 
 
 ## Rough Agenda
 - Release of [Jam v0.2.0](https://github.com/joinmarket-webui/jam/milestone/3)
+- Changes in upcoming JoinMarket v0.9.11 (e.g. custom tx fee on direct-send)
 - Update on the UI/UX research project (https://bitcoinresearch.xyz/)
 - [Insert new items here]
 
