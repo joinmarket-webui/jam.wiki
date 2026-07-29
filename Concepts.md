@@ -1,4 +1,4 @@
-Backend wishlist
+### Backend wishlist
 
 - [ ] add mixdepth to address response
 - [ ] update multiple config props in one request
@@ -14,7 +14,7 @@ Backend wishlist
       WALLET__SCAN_LOOKBACK_BLOCKS
 ```
 
-Questions
+### Questions
 - [ ] should zero-fee makers should be encouraged via UI?
 - [ ] should unbonded makers have zero-fee requirement for offers?
  
