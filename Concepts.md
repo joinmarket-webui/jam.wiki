@@ -13,6 +13,7 @@
       WALLET__BACKGROUND_FULL_RESCAN
       WALLET__SCAN_LOOKBACK_BLOCKS
 ```
+- [ ] in joinmarket-clientserver fidelity bonds outputs are always 'frozen' and must be manually unfrozen by the user (which Jam disallows)
 
 ### Questions
 - [ ] should zero-fee makers should be encouraged via UI?
